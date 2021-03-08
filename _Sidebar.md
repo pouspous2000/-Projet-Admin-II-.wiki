@@ -2,7 +2,7 @@
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-du-DNS-Public"> Analyse du DNS Public<a>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Etat-de-configuration-du-DNS-Public"> Etat de configuration du DNS Public <a>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Documentation-du-DNS-Public"> Documentation du DNS Public <a>
-*  <a href = ""> Sécurisation du DNS Public <a><br>
+*  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/S%C3%A9curisation-du-DNS-Public"> Sécurisation du DNS Public <a><br>
 
 # **Service Web public** <br>
 *  <a href = ""> Analyse du Web public<a>
