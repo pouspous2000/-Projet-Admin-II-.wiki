@@ -8,7 +8,7 @@
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-du-Web-Public"> Analyse du Web public<a>
 *  <a href = ""> Etat de configuration du Web Public <a>
 *  <a href = ""> Documentation du Web public <a>
-*  <a href = ""> Sécurisation du Web public <a><br>
+*  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/S%C3%A9curisation-du-Web-Public"> Sécurisation du Web public <a><br>
 
 # **Service Mail** <br>
 *  <a href = ""> Analyse du Service Mail<a>
