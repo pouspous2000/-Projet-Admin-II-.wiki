@@ -1,6 +1,6 @@
 # **Service DNS Public** <br>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-du-DNS-Public"> Analyse du DNS Public<a>
-*  <a href = ""> Etat de configuration du DNS Public <a>
+*  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Etat-de-configuration-du-DNS-Public"> Etat de configuration du DNS Public <a>
 *  <a href = ""> Documentation du DNS Public <a>
 *  <a href = ""> Sécurisation du DNS Public <a><br>
 
