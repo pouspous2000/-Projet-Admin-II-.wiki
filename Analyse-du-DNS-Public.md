@@ -1,2 +1,1 @@
-_Editeur = Cécile Bonnet _
-
+_Editeur : Cécile Bonnet_
