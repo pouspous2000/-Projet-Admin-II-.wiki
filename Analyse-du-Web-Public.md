@@ -42,6 +42,8 @@ Free and the most popular web server in the world developed by the Apache Softwa
 
 The Apache Tomcat has been developed to support servlets and JSP scripts. Though it can serve as a standalone server, Tomcat is generally used along with the popular Apache HTTP web server or any other web server. Apache Tomcat is free and open source and can run on different operating systems like Linux, Unix, Windows, Mac OS X, Free BSD.
 
+## Choix et justification de la solution choisie
+
 
 * Configuration
 ***
