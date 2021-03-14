@@ -16,4 +16,10 @@ Les besoins sont les suivants ;
 
 # Solutions envisageables 
 
--Asterisk + FreePBX (GUI) : compatible avec Linux/MacOS/Windows
+![ASTERIS_LOGO](https://assets.goodfirms.co/software/general/asterisk.png)
+
+* Asterisk + FreePBX (GUI) : compatible avec Linux/MacOS/Windows
+
+![SIPXCOM_LOGO](https://assets.goodfirms.co/software/general/sipxcom.png)
+
+* Sipxcom
