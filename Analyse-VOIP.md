@@ -12,4 +12,4 @@ Les besoins sont les suivants ;
 1. Les commerciaux sont dans un même bureau et peuvent joindre tout le monde en interne sauf le directeur. Lorsqu'ils sont en déplacement ils disposent d'un smartphone pour les contacts
 1. La direction possède un numéro qui peut joindre tous les postes internes et l'extérieur. Ce numéro ne peut être joint que via la secrétaire
 
-*
+* Les employés disposent d'une boîte vocale
