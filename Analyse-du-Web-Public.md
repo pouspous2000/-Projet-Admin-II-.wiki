@@ -1,6 +1,6 @@
 # Besoins techniques
 ***
-Le client souhaiterait 3 sites web différents :
+Le client souhaiterait 3 sites web différents. A savoir que pour chacun de ces sites, une code sources à déjà été écrit ;
 
 * **Outil ERP web**
  
