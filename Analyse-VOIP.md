@@ -15,3 +15,5 @@ Les besoins sont les suivants ;
 * Les employés disposent d'une boîte vocale
 
 # Solutions envisageables 
+
+-Asterisk + FreePBX (GUI) : compatible avec Linux/MacOS/Windows
