@@ -27,6 +27,6 @@ Free open source popular web server including IMAP/POP3 proxy server. Hosting ab
 
 ![APACHE_LOGO](https://www.webdevelopersnotes.com/hosting/apache-web-server-logo.gif)
 
-* APACHE ;
+* APACHE Web Server ;
  
 Free and the most popular web server in the world developed by the Apache Software Foundation. Apache web server is an open source software and can be installed and made to work on almost all operating systems including Linux, Unix, Windows, FreeBSD, Mac OS X and more. About 60% of the web server machines run the Apache web server 
