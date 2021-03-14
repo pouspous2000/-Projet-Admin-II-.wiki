@@ -28,7 +28,7 @@
 *  <a href = ""> Documentation du Service VoIp <a>
 *  <a href = ""> Sécurisation du Service VoIp <a><br>
 
-# **Service de Gestion des Protocoles** <br>
+# **Service de Gestion de Prototype** <br>
 *  <a href = ""> Analyse du Service de Gestion des Protocoles <a>
 *  <a href = ""> Etat de configuration du Service de Gestion des Protocoles <a>
 *  <a href = ""> Documentation du Service Gestion des Protocoles <a>
