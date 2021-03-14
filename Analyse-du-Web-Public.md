@@ -1,6 +1,6 @@
 # Besoins techniques
 ***
-Le client souhaiterait 3 sites web différents :
+* Le client souhaiterait 3 sites web différents :
 
 1. Outil ERP web 
 Un logiciel professionnel permettant de gérer un ensemble de processus au sein de l'entreprise afin de gérer plusieurs fonctions de gestion. Ce progiciel 
