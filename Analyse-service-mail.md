@@ -16,6 +16,64 @@ Il nous faudra dans un premier temps créer un serveur mail, avec un accès au s
 
 ## Choix et justification de la solution choisie
 
+* ## Apache James
+
+Avantage:
+
+* Open source
+* Contient les protocoles SMTP (protocole de communication) et POP3 (protocole de récupération de messagerie). C’est    un serveur qui possède la fonctionnalité d’envoyer et de recevoir des messages électronique. 
+* Développé par Apache et peut être plus accessible si le serveur Web est également apache.
+* Permet aux utilisateurs d’écrire ou de coder leur mails avec des bases de données.
+* Compatible avec Linux, Mac OS et Windows
+
+
+* ## Exim
+
+Avantages :
+
+* Hautement configurable, permet la gestion de la politique de flux des courriers, permet à l’administrateur de décider qui envoie ou fait passer du courriel.
+* Permet de traiter des milliers de message en même temps.
+
+Désavantages :
+
+* Gère mal lorsqu’il y a une longue fil d’attente car il n’a pas la gestion de cette dernière
+* Ne permet pas de réceptionner des messages.
+* Non compatible avec Windows 
+
+* ## Qmail
+
+Avantages :
+
+* Possède des commandes simples et une bonne sécurité. 
+* Il gère en native le protocole SMTP. 
+
+Désavantages :
+
+* Les sources sont distribuées par beaucoup de monde qui ont avait l’autorisation.
+* Non compatible avec Windows
+
+* ## Zimbra
+
+Avantages :
+
+* Comprend un serveur de messagerie et un serveur client Web
+* Possède un version open source
+* Fonctionne sous Linux, Mac 
+* Mysql MariaDB sont inclus
+* Permet d’envoyer et de réceptionner des messages électroniques 
+
+Désavantages :
+
+* Non compatible avec Windows.
+
+* ## Blue Mind
+
+Avantages :
+
+* Accessible via un navigateur y compris en mode déconnecté.
+* Permet l’envoi et la réception de messages (SMTP/POP/IMAP)
+
+
 
 
 
