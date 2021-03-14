@@ -17,3 +17,6 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 # Solutions envisageables
 ***
+
+* NGINX ![NGINX_LOGO](https://www.webdevelopersnotes.com/hosting/nginx-web-server-logo.gif)
+* APACHE
