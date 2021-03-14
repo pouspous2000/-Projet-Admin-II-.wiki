@@ -15,6 +15,8 @@ Les besoins sont les suivants ;
 * Les employés disposent d'une boîte vocale
 
 # Solutions envisageables 
+***
+
 
 ![ASTERIS_LOGO](https://assets.goodfirms.co/software/general/asterisk.png)
 
