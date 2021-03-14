@@ -1,11 +1,13 @@
 _Editeur : Cécile Bonnet_
 
-# Besoins Techniques 
+# Besoins Techniques
 
+"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe 
 
-# Solutions Envisageable
+# Solutions Envisageables
 
-* ## Bind9 
+<details>
+<summary> Bind9 </summary>
 
 ### Introduction. 
 Bind9 est une implémentation du protocole DNS qui a été développé uniquement pour des systèmes de type UNIX. C'est le serveur le plus utilisé d'internet. Il fournit des services de résolution de noms à l'aide d'un démon et contient un utilitaire d'administration. 
@@ -19,8 +21,10 @@ Bind9 est une implémentation du protocole DNS qui a été développé uniquemen
 ### Inconvénients 
 * Il est reconnu pour avoir eu des failles de sécurités par le passé qui ont été comblés. 
 * Il gère mal la gestion des vues. 
+</details>
 
-* ## PowerDNS 
+<details>
+<summary> PowerDNS </summary>
 
 ### Introduction 
 PowerDNS est un serveur libre de nom de domaine. Il permet de gérer des bases de données PostgreSQL ou MySQL. Il possède une interface d'administration qui n'est accessible qu'aux utilisateurs ayant les droits. Disponible pour les serveurs UNIX. 
@@ -34,8 +38,10 @@ PowerDNS est un serveur libre de nom de domaine. Il permet de gérer des bases d
 
 ### Inconvénients 
 * Il possède une communauté moins importante ce qui fait qu'il ai moins de documentation. 
+</details>
 
-## DjbDNS 
+<details>
+<summary> DjbDNS </summary>
 
 ### Introduction 
 DjbDNS est un une implémentation du protocole DNS qui a été créé suite à la faille de sécurité de BIND. 
@@ -46,13 +52,15 @@ DjbDNS est un une implémentation du protocole DNS qui a été créé suite à l
 
 ### Inconvénients
 * Il a une syntaxes dans ses fichiers de zones différents des autres UNIX. 
+</details>
 
-## MaraDNS 
+<details>
+<summary> MaraDNS </summary>
 
 ### Introduction 
 MaraDNS est une implémentation de système de noms de domaine open source. Il peut être configuré qui agit comme un serveur cache, récursif ou autoritaire.
 
-### Anvantages
+### Avantages
 * Il est gratuit et Open Source.
 * Il est très léger et portable.
 * Il est  sécurisé. 
@@ -61,8 +69,10 @@ MaraDNS est une implémentation de système de noms de domaine open source. Il p
 ### Inconvénients 
 * Il ne possède assez peu de fonctionnement par rapport aux autres implémentations DNS. 
 * Il faut le redémarrer pour actualiser les ressources reccords. 
+</details>
 
-## Unbound 
+<details>
+<summary> Unbound </summary>
 
 ### Introduction 
 
@@ -72,8 +82,51 @@ MaraDNS est une implémentation de système de noms de domaine open source. Il p
 * Il est simple pour un LAN de petite taille. 
 * Il utilise des clefs d'authentification en local. 
 ### Inconvénients
-
 * Il ne crypte pas les données. 
 
+</details>
+
+# Choix et Justification 
+
+Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord car il a été spécialement développé pour UNIX ce qui le rend particulièrement adéquate pour être configuré sur un VPS Debian qui tourne sous Linux. Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. De plus, c'est une technologie qui est maitrisé puisqu'elle a été étudié dans le cadre du cours d'admin. Et finalement parce que Bind est une référence en matière de service DNS. 
+Les inconvénients restent minimes puisque les problèmes de sécurités ont été comblés avec la version Bind9 qui est une réécriture complète et la gestion des vues ne sera pas utilisé lors de ce projet. 
+
+
+# Configuration 
+
+1. Installer le serveur DNS Bind. 
+2. Déclarer les zones (correspondant au domaine externe) gérés sur ce serveur DNS.
+3. Créer un fichier pour chaque zone déclaré. 
+4. Création d'une zone de recherche inverse (ip -> domaine).
+5. Déclaration du sous-domaine au domaine parent (délégation)
+6. Vérification du fonctionnement. 
  
-  
+# Sources
+
+http://www.iro.umontreal.ca/~kropf/ift-6052/notes/DNS/index.html<br>
+https://serverfault.com/questions/32683/djbdns-vs-bind<br>
+https://notamax.be/creer-un-serveur-dns-avec-bind9/<br>
+http://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-rg-fr-4/ch-bind.html<br>
+https://forum.ubuntu-fr.org/viewtopic.php?id=1990484<br>
+https://maradns.samiam.org/dns_software.html<br>
+https://doc.powerdns.com/<br>
+https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/<br>
+http://sdz.tdct.org/sdz/apprenez-le-fonctionnement-des-reseaux-tcp-ip.html<br>
+https://maradns.samiam.org/<br>
+http://linuxmafia.com/faq/Network_Other/dns-servers.html#maradns<br>
+https://doc.ubuntu-fr.org/unbound<br>
+http://wiki.openip.fr/doku.php<br>
+https://fr.wikibooks.org/wiki/S%C3%A9curit%C3%A9_des_syst%C3%A8mes_informatiques/S%C3%A9curit%C3%A9_informatique/DNS_avec_BIND_9<br>
+https://specialties.bayt.com/fr/specialties/q/303010/what-is-the-dns-forwarder/<br>
+https://fr.wikipedia.org/wiki/BIND<br>
+https://desgeeksetdeslettres.com/web/powerdns<br>
+https://linuxfr.org/news/un-nouveau-serveur-dns-libre-powerdns<br>
+https://www.nlnetlabs.nl/projects/unbound/about/<br>
+https://maradns.samiam.org/summary.html#funding<br>
+http://linuxmafia.com/faq/Network_Other/dns-servers.html#maradns<br>
+https://en.wikipedia.org/wiki/MaraDNS<br>
+https://www.titanhq.fr/alternatives-opendns-filtrage-web/#:~:text=Inconv%C3%A9nients%20d'OpenDNS&text=L'autre%20inconv%C3%A9nient%20de%20l,consulter%20des%20sites%20%C3%A0%20risque.<br>
+https://fr.wikipedia.org/wiki/OpenDNS<br>
+https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/<br>
+https://doc.ubuntu-fr.org/pdns<br>
+https://www.informatiweb-pro.net/admin-systeme/linux/debian-ubuntu-configurer-un-serveur-dns-bind.html<br>
