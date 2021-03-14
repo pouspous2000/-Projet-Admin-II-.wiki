@@ -17,6 +17,7 @@ Les besoins sont les suivants ;
 # Solutions envisageables 
 ***
 
+## Liste des solutions possibles
 
 ![ASTERIS_LOGO](https://assets.goodfirms.co/software/general/asterisk.png)
 
@@ -29,6 +30,10 @@ Les besoins sont les suivants ;
 * Sipxcom ;
 
 //Résumé
+
+## Choix et justification de la solution
+
+//Asterisk ?
 
 # Configuration du service
 ***
