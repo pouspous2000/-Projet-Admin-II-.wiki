@@ -1,2 +1,5 @@
 # Besoins techniques
 ***
+
+## Solutions envisageables
+***
