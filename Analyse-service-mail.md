@@ -9,7 +9,7 @@ Elle souhaite également avoir des adresses mails génériques:
 
 # Solutions envisageables
 ***
-Il nous faudra dans un premier temps créer un serveur mail qui permettra les échanges. 
+Il nous faudra dans un premier temps créer un serveur mail, avec un accès au serveur web, qui permettra les échanges. Pour se faire plusieurs protocoles doivent être mis en place. 
 
 ## Liste des solutions 
 
