@@ -13,3 +13,5 @@ Les besoins sont les suivants ;
      * La direction possède un numéro qui peut joindre tous les postes internes et l'extérieur. Ce numéro ne peut être joint que via la secrétaire
 
 * Les employés disposent d'une boîte vocale
+
+# Solutions envisageables 
