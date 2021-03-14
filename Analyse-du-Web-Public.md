@@ -44,6 +44,8 @@ The Apache Tomcat has been developed to support servlets and JSP scripts. Though
 
 ## Choix et justification de la solution choisie
 
+//probablement APACHE web server + justification
+
 
 # Configuration
 ***
