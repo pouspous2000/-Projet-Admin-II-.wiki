@@ -20,7 +20,6 @@ Avantage:
 
 * Open source
 * Contient les protocoles SMTP (protocole de communication) et POP3 (protocole de récupération de messagerie). C’est    un serveur qui possède la fonctionnalité d’envoyer et de recevoir des messages électronique. 
-* Développé par Apache et peut être plus accessible si le serveur Web est également apache.
 * Permet aux utilisateurs d’écrire ou de coder leur mails avec des bases de données.
 * Compatible avec Linux, Mac OS et Windows
 
@@ -76,7 +75,7 @@ Avantages :
 
 # Choix et justification
 
-Apache James est une bonne solution pour le serveur mail de l'entreprise. Il contient les protocoles SMTP et POP utiles à l'envoie et la réception des messages électroniques. Il permet le stockage d'une base de données. Il possède une bonne documentation qui nous guidera pour l'installation et la configuration du service.
+Apache James est une bonne solution pour le serveur mail de l'entreprise. Il contient les protocoles SMTP et POP utiles à l'envoie et la réception des messages électroniques. Il permet le stockage d'une base de données. Il possède une bonne documentation qui nous guidera pour l'installation et la configuration du service via des lignes de commande.
 
 
 # Sources 
