@@ -59,11 +59,27 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 # Configuration
 ***
 
-- [x] ...
-- [x] ...
-- [x] ...
-- [x] ...
+- [x] Travailler sur Linux (Ubuntu)
 
+- [X] Posséder un VPS
+
+- [ ] Installer un pare-feu
+
+- [ ] Installation de APACHE sur le vps du serveur Web
+
+- [ ] Sécurisation du serveur web
+
+- [ ] Installation de PHP sur le vps
+
+- [ ] Connecter la base de données MySQL au vps 
+
+- [ ] Lier le domaine de chaque site déjà existant au serveur web
+
+- [ ] Limiter l'accès au domain b2b aux revendeurs
+
+- [ ] Autoriser l'accès au site vitrine à tout le monde
+
+- [ ] Autoriser l'accès au serveur web depuis Internet
 # Sources
 
 _https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.html_
