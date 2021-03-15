@@ -71,6 +71,8 @@ Une grosse différence avec SIPFoundry est la différence de prix non négligeab
 
 - [ ] Sécurisez le serveur VoIP
 
+- [ ] Créer une image Docker de la configuration globale
+
 ## Sources
 
 _https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/_
