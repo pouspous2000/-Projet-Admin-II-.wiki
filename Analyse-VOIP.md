@@ -43,7 +43,18 @@ Son but est de regrouper les meilleures caractéristiques d'Asterisk en une inte
 
 ## Choix et justification de la solution
 
-//Asterisk ?
+### Pourquoi Asterisk ?
+
+Nous avons choisi de travail avec Asterix et son interface graphique car en plus d'être le plus répandu dans le monde, Asterisk permet le télétravail, ce qui permettra aux commerciaux en déplacement de toujours être capable de contacter l'entreprise depuis l'extérieur grâce à un portable ou un smartphone. 
+Astérisk possède également des coûts très avantageux sur la vision globale. Les communications intersites sont gratuites et le boitier classique (qui est payant) est désormais remplacé par un logiciel directement implémenté sur le serveur et qui est entièrement gratuit.
+La maintenance est aussi beaucoup plus facile avec Asterisk, car la maintenance téléphonique est remplacée par de la maintenance informatique, beaucoup plus facile pour nous a gérer (et efficace!). L'administration est donc centralisée. 
+La téléphonie sur IP ne nécéssite plus non plus de cablage spécifique, tout repose sur le réseau informatique de l'entreprise.
+
+### Comparatif avec les autres solutions
+
+Peu de comparatif existe entre les différentes solutions proposées mais globalement, Asterisk + freePBX est la meilleurs alternative car il possède moins de vulnérabilité du côté de la sécurité. De plus son interface graphique est la mieux réalisée. FreePBX est régulièrement mis à jour et possède une communauté beaucoup plus développée.
+Elastix semble également avoir une limitation qui est de 8 appels SIM gratuit pour 25 utilisateurs ais ce chiffre tend à changer des les mois (années?) qui suivent.
+Une grosse différence avec SIPFoundry est la différence de prix non négligeable (gratuit pour Asterisk et à partir de 500€/mois pour SIPF).
 
 # Configuration du service
 ***
@@ -59,5 +70,11 @@ Son but est de regrouper les meilleures caractéristiques d'Asterisk en une inte
 ## Sources
 
 _https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/_
+
+_http://wapiti.enic.fr/commun/ens/peda/options/ST/RIO/pub/exposes/exposesrio2009-ttnfa2010/riem-hayot/index.htm_
+
+_https://wikimemoires.net/2011/03/etude-comparative-des-plateformes-voip-et-asterisk/_
+
+_https://community.spiceworks.com/topic/605537-freepbx-vs-elastix_
 
 
