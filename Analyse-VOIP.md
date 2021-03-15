@@ -59,27 +59,17 @@ Une grosse différence avec SIPFoundry est la différence de prix non négligeab
 # Configuration du service
 ***
 
-- [x] Travailler sur Linux (Ubuntu)
+- [X] Posséder un VPS et travailler sur Linux (Ubuntu)
 
-- [X] Posséder un VPS
+- [ ] Installer Asterisk sur le VPS qui hébergera le server VoIP
 
-- [ ] Installer un pare-feu
+- [ ] Configurer Asteisk, les utilisateurs et le Dialplan (définition de la stratégie de gestion des appels entrants et sortants) dans les fichiers de config etc/asterisk/XXXXX
 
-- [ ] Installation de APACHE sur le vps du serveur Web
+- [ ] Configurer la langue par défaut en français
 
-- [ ] Sécurisation du serveur web
+- [ ] Attribuez les numéros IP de chaque lignes pour chaque utilisateurs avec leurs limitations
 
-- [ ] Installation de PHP sur le vps
-
-- [ ] Connecter la base de données MySQL au vps 
-
-- [ ] Lier le domaine de chaque site déjà existant au serveur web
-
-- [ ] Limiter l'accès au domain b2b aux revendeurs
-
-- [ ] Autoriser l'accès au site vitrine à tout le monde
-
-- [ ] Autoriser l'accès au serveur web depuis Internet
+- [ ] Sécurisez le serveur VoIP
 
 ## Sources
 
@@ -90,5 +80,7 @@ _http://wapiti.enic.fr/commun/ens/peda/options/ST/RIO/pub/exposes/exposesrio2009
 _https://wikimemoires.net/2011/03/etude-comparative-des-plateformes-voip-et-asterisk/_
 
 _https://community.spiceworks.com/topic/605537-freepbx-vs-elastix_
+
+_https://doc.ubuntu-fr.org/asterisk_
 
 
