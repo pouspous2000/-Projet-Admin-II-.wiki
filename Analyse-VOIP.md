@@ -29,6 +29,10 @@ Les besoins sont les suivants ;
 
 * Sipxcom ;
 
+![ELASTIX_LOGO](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Isotipo-elastix.png/220px-Isotipo-elastix.png)
+
+* Elastix
+
 //Résumé
 
 ## Choix et justification de la solution
