@@ -24,7 +24,7 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 
 * NGINX ;
 
-Free open source popular web server including IMAP/POP3 proxy server. Hosting about 7.5% of all domains worldwide, Nginx is known for its high performance, stability, simple configuration and low resource usage. This web server doesn’t use threads to handle requests rather a much more scalable event-driven architecture which uses small and predictable amounts of memory under load.
+Serveur web open source populaire qui inclut également un serveur proxy IMAP/POP3. Il est utilisé par 7.5% des domaines dans le monde. Connu pour ses grandes performances, stabilité et configuration simple, NGINX n'utilise presque pas de ressource. 
 
 
 
@@ -32,7 +32,8 @@ Free open source popular web server including IMAP/POP3 proxy server. Hosting ab
 
 * APACHE Web Server ;
  
-Free and the most popular web server in the world developed by the Apache Software Foundation. Apache web server is an open source software and can be installed and made to work on almost all operating systems including Linux, Unix, Windows, FreeBSD, Mac OS X and more. About 60% of the web server machines run the Apache web server 
+ 
+Le plus populaire et open source serveur web dans le monde. Developpé par Apache Software Foundation. Le server web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Presque 60% des serveurs web tournent sous APACHE web server. 
 
 
 
@@ -40,11 +41,14 @@ Free and the most popular web server in the world developed by the Apache Softwa
 
 * APACHE Tomcat ;
 
-The Apache Tomcat has been developed to support servlets and JSP scripts. Though it can serve as a standalone server, Tomcat is generally used along with the popular Apache HTTP web server or any other web server. Apache Tomcat is free and open source and can run on different operating systems like Linux, Unix, Windows, Mac OS X, Free BSD.
+Apache Tomcat a été développé pour supporté des servlets (classe Java) et des scripts JSP (JavaServer Pages). Il peut toujours servir de serveur autonome. Souvent utilisé avec Apache HTTP web server ou tout autre webserver. C'est un serveur open source et tourne sous différents systèmes d'opérations
 
 ## Choix et justification de la solution choisie
 
-//probablement APACHE web server + justification
+### Pourquoi Apache Web Server ?
+
+Nous avons décider d'utiliser Apache Web Server pour notre server web car premièrement c'est le serveur web le plus utilisé dans le monde, son potentiel n'est donc plus à démontrer. Mais ce n'est pas tout, Apache est avant tout open source, même dans le domaine commerciale ce qui réduira grandement le coût du développement. Apache se dit aussi très stable et fiable et qui déploye régulièrement des mise à jours et des correctifs de sécurité. Il fonctionne tout aussi bien sur Windows que sur Unix (nous sommes sous Unix dans notre cas). Et dernière chose, Apache Web Server possède un très grande communauté, il n'est donc pas difficile de trouver de la documentation/ de l'aide sur ce que l'on veut.
+Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront que très peu d'impact sur le projet). Il rencontre quelques soucis lors d'un traffic très élevé sur le site web, mais dans notre cas, le traffic ne sera pas aussi important que pour générer un tel problème. Et enfin, Apache possède tellements d'options de configurations que cela pourrait mener à des failles dans la sécurité. 
 
 
 # Configuration
