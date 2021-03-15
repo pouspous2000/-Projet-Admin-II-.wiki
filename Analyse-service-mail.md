@@ -14,8 +14,6 @@ Il nous faudra dans un premier temps créer un serveur mail, avec un accès au s
 ## Liste des solutions 
 
 
-## Choix et justification de la solution choisie
-
 * ## Apache James
 
 Avantage:
