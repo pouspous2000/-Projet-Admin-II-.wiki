@@ -19,7 +19,7 @@ Bind9 est une implémentation du protocole DNS qui a été développé uniquemen
 * Il peut être configuré comme serveur Résolveur ou Autoritaire. 
 
 ### Inconvénients 
-* Il est reconnu pour avoir eu des failles de sécurités par le passé (qui ont été comblés). 
+* Il est reconnu pour avoir eu des failles de sécurités par le passé (qui ont été comblés avec une no). 
 * Il gère mal la gestion des vues. 
 </details>
 
@@ -27,17 +27,17 @@ Bind9 est une implémentation du protocole DNS qui a été développé uniquemen
 <summary> PowerDNS </summary>
 
 ### Introduction 
-PowerDNS est un serveur libre de nom de domaine. Il permet de gérer des bases de données PostgreSQL ou MySQL. Il possède une interface d'administration qui n'est accessible qu'aux utilisateurs ayant les droits. Disponible pour les serveurs UNIX. 
+PowerDNS est un serveur libre de nom de domaine. Il permet de gérer des bases de données PostgreSQL ou MySQL. Il possède une interface d'administration qui n'est accessible qu'aux utilisateurs ayant les droits. Il est disponible pour les serveurs UNIX. 
 
 ### Avantages 
 * Il est Open Sources. 
-* Il peut être configuré comme serveur Résolveur ou Autoritaire. 
+* Il peut être configuré comme serveur Cache par défaut mais peut aussi être configuré comme Résolveur ou comme serveur Autoritaire. 
 * Il a un est facilement configurable pour de petites installations. 
 * Il est très sécurisé. 
 * Il fournit des statistiques sur les opérations ce que permet de facilement repérer les problèmes. 
 
 ### Inconvénients 
-* Il possède une communauté moins importante ce qui fait qu'il ai moins de documentation. 
+* Il possède une communauté moins importante ce qui fait qu'il ait moins de documentation. 
 </details>
 
 <details>
@@ -51,14 +51,14 @@ DjbDNS est un une implémentation du protocole DNS qui a été créé suite à l
 * Il est plus sécurisé que Bind. 
 
 ### Inconvénients
-* Il a une syntaxes dans ses fichiers de zones différents des autres UNIX. 
+* Il a une syntaxes dans ses fichiers de zone différentes des autres UNIX. 
 </details>
 
 <details>
 <summary> MaraDNS </summary>
 
 ### Introduction 
-MaraDNS est une implémentation de système de noms de domaine open source. Il peut être configuré qui agit comme un serveur cache, récursif ou autoritaire.
+MaraDNS est une implémentation de système de noms de domaine. Il peut être configuré comme un serveur cache, récursif ou autoritaire.
 
 ### Avantages
 * Il est gratuit et Open Source.
