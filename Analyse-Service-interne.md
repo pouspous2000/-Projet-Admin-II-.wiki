@@ -12,11 +12,10 @@ Pour avoir accès aux différents services, nous devons mettre en place des prot
 * ## Un service DNS
 
 Il va permettre de traduire les noms de domaine en adresse ip. Soit le serveur DNS répond à la requête, soit il redirige vers un autre serveur. Un fichier pour chaque zone contient l'enregistrement DNS de chaque zone. Un record SOA sera utiles pour déterminer si le serveur interrogé est bien dans la zone. 
-L'entreprise souhaite un site internet accessible dans l'url du navigateur des clients. Il est donc important de mettre à disposition un service DNS. De plus des serveurs SOA internes et externes ainsi qu'un résolveur seront utiles.
+L'entreprise souhaite un site internet accessible dans l'url du navigateur des clients. Il est donc important de mettre à disposition un service DNS. De plus des serveurs SOA internes et externes pour l'accès aux différentes zones (zone DMZ et zone interne) ainsi qu'un résolve pour la communication entre les serveurs, seront nécessaires pour répondre aux requêtes. 
 
 
 * ## Un serveur DHCP
-
 
 C'est un protocole réseau qui assure la configuration automatique des paramètres IP des machines en lui attribuant une adresse IP et un masque de sous-réseau. En lui adressant une plage d'adresse IP, ce dernier les distribuera sur les différentes machines ou serveurs tel que le serveur DNS.
 
