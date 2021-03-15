@@ -49,6 +49,8 @@ Désavantages :
 
 * Les sources sont distribuées par beaucoup de monde qui ont avait l’autorisation.
 * Non compatible avec Windows
+* Ne procure pas le protocole POP
+
 
 * ## Zimbra
 
@@ -77,7 +79,14 @@ Avantages :
 Apache James est une bonne solution pour le serveur mail de l'entreprise. Il contient les protocoles SMTP et POP utiles à l'envoie et la réception des messages électroniques. Il permet le stockage d'une base de données. Il possède une bonne documentation qui nous guidera pour l'installation et la configuration du service.
 
 
-
+# Sources 
+https://james.apache.org
+https://www.bluemind.net
+https://open-source-guide.com/Solutions/Infrastructure/Messagerie-emailing-groupware/Blue-mind
+https://docs.tipimail.com/fr/integrate/smtp/servers/exim/
+https://cr.yp.to/qmail.html
+https://ftp.traduc.org/doc-vf/gazette-linux/html/2009/158/lg158-D.html
+http://www.chicoree.fr/w/Premiers_pas_avec_Apache_James
 
 # Configuration
 ***
