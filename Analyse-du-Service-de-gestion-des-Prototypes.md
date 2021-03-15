@@ -4,13 +4,13 @@ _Editeur : Cécile Bonnet_
 
 ## Représentation du réseau interne et externe du magasin Woody Toys
 
-![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/InkedCapture%20d%E2%80%99%C3%A9cran%202021-03-15%20%C3%A0%2000.44.53_LI.jpg)
+![Schéma ]()
 
 ### Légende du schéma
-![Légende](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Capture%20d%E2%80%99%C3%A9cran%202021-03-15%20%C3%A0%2000.11.21.png)
+![Légende]()
 
 ### Adressage IP du Schéma 
-![adressage Ip](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Capture%20d%E2%80%99%C3%A9cran%202021-03-15%20%C3%A0%2000.34.59.png)
+![adressage Ip]()
 
 ***
 
@@ -37,7 +37,7 @@ Dans notre sous-réseau on y retrouve : <br>
 
 ## Représentation de la distribution des services sur les vps 
 
-![Prototype](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Capture%20d’écran%202021-03-15%20à%2002.00.06.png)
+![Prototype]()
 
 ## Explication du Prototype 
 
