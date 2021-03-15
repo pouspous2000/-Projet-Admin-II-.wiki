@@ -28,4 +28,10 @@ Le schéma est définie en 3 zones principales
 >* **Le résolveur** : Le serveur résolveur va effectuer des requêtes récursives (il va communiquer avec d'autres serveurs pour trouver la reponse à la requête). 
 3. **Serveur Forwarder** : Le serveur Forwarder va rediriger certaines requêtes vers un serveur définie.
 
+# Schéma du prototype 
+
+## Représentation de la distribution des services sur les vps 
+
+![Prototype](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Capture%20d’écran%202021-03-15%20à%2002.00.06.png)
+
 
