@@ -87,6 +87,6 @@ _https://community.spiceworks.com/topic/605537-freepbx-vs-elastix_
 
 _https://doc.ubuntu-fr.org/asterisk_
 
-//ne pas utiliser la GUI de astersik
+//ne pas utiliser la GUI de astersik, separer les config en 3 points différents. définir le Dualplan (plan de numérotation de chaque)
 
 
