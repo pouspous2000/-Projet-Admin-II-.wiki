@@ -54,7 +54,7 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 
 * NGINX aurait été miex adapté pour un grand traffic sur le site web, car il ne rencontre pas de soucis lorsqu'il est face a un traffic élevé. De plus l'architectue de NGINX est basée sur les évènements et ne crée donc pas un nouveau processus pour chaque requête ce qui permet un répartition des requêtes beaucoup plus efficaces. Mais Apache Web Server sait se différencier sur sa configuration simple, ses nombreux modules et son environnement convivial.
 
-* Tomcat
+* Tomcat a été spécifiquement conçu pour les applications en Java, comme ici nous utiliseront du PHP pour les pages dynamiques, il n'y avait pas beaucoup d'intérêts de l'utiliser, même si il est tout à fait compatible avec les autres langages. Il est donc moins efficace que AWS dans autre chose que JAVA. Il est également moins configurable que ses 2 autres rivaux.
 
 # Configuration
 ***
@@ -66,10 +66,12 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 
 # Sources
 
-https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.html
+_https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.html_
 
-http://www.ordinateur.cc/r%C3%A9seaux/Autre-R%C3%A9seaux-informatiques/78896.html
+_http://www.ordinateur.cc/r%C3%A9seaux/Autre-R%C3%A9seaux-informatiques/78896.html_
 
-https://fr.wikipedia.org/wiki/Serveur_web
+_https://fr.wikipedia.org/wiki/Serveur_web_
 
-https://www.webdevelopersnotes.com/web-servers-list
+_https://www.webdevelopersnotes.com/web-servers-list_
+
+_https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/#Les-avantages-et-inconvenients-dApache_
