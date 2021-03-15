@@ -50,6 +50,11 @@ Apache Tomcat a été développé pour supporté des servlets (classe Java) et d
 Nous avons décider d'utiliser Apache Web Server pour notre server web car premièrement c'est le serveur web le plus utilisé dans le monde, son potentiel n'est donc plus à démontrer. Mais ce n'est pas tout, Apache est avant tout open source, même dans le domaine commerciale ce qui réduira grandement le coût du développement. Apache se dit aussi très stable et fiable et qui déploye régulièrement des mise à jours et des correctifs de sécurité. Il fonctionne tout aussi bien sur Windows que sur Unix (nous sommes sous Unix dans notre cas). Et dernière chose, Apache Web Server possède un très grande communauté, il n'est donc pas difficile de trouver de la documentation/ de l'aide sur ce que l'on veut.
 Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront que très peu d'impact sur le projet). Il rencontre quelques soucis lors d'un traffic très élevé sur le site web, mais dans notre cas, le traffic ne sera pas aussi important que pour générer un tel problème. Et enfin, Apache possède tellements d'options de configurations que cela pourrait mener à des failles dans la sécurité. 
 
+### Comparatif avec les autres solutions 
+
+* NGINX aurait été miex adapté pour un grand traffic sur le site web, car il ne rencontre pas de soucis lorsqu'il est face a un traffic élevé. De plus l'architectue de NGINX est basée sur les évènements et ne crée donc pas un nouveau processus pour chaque requête ce qui permet un répartition des requêtes beaucoup plus efficaces. Mais Apache Web Server sait se différencier sur sa configuration simple, ses nombreux modules et son environnement convivial.
+
+* Tomcat
 
 # Configuration
 ***
