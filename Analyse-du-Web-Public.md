@@ -93,3 +93,6 @@ _https://fr.wikipedia.org/wiki/Serveur_web_
 _https://www.webdevelopersnotes.com/web-servers-list_
 
 _https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/#Les-avantages-et-inconvenients-dApache_
+
+
+//mieux définir les besoins techniques , changer TOMCAT par un plus efficace
