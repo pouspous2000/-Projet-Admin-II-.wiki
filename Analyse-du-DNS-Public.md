@@ -94,10 +94,10 @@ Les inconvénients restent minimes puisque les problèmes de sécurité ont ét�
 
 # Configuration 
 
-1. Installer le serveur DNS Bind. 
-2. Déclarer les zones (correspondant au domaine externe) gérés sur ce serveur DNS.
-3. Créer un fichier pour chaque zone déclaré. 
-4. Création d'une zone de recherche inverse (ip -> domaine).
+1. Initialiser un container Docker.
+2. Installer le serveur DNS Bind. 
+3. Déclarer les zones (correspondant au domaine externe) gérés sur ce serveur DNS.
+4. Créer un fichier pour chaque zone déclaré. 
 5. Déclaration du sous-domaine au domaine parent (délégation)
 6. Vérification du fonctionnement. 
  
