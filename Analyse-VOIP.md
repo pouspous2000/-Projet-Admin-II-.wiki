@@ -23,17 +23,23 @@ Les besoins sont les suivants ;
 
 * Asterisk + FreePBX (GUI) ;
 
- compatible avec Linux/MacOS/Windows
+Le plus connu dans le domaine du VoIP open source, considéré comme le standard. Utilisé a travers le monde entier, Asterisk continue d'évoluer chaque année.
+Asterisk va de pair avec PBX (interface graphique) qui inclut un menu avec une voix interactive, distribution automatique des appels, appels en conférences et le voicemail classique. Asterisk sait transformer tous les ordinateurs en un serveur de communication. Compatible avec la plupart des systèmes d'opérations.
 
 ![SIPXCOM_LOGO](https://assets.goodfirms.co/software/general/sipxcom.png)
 
 * Sipxcom ;
 
+Le plus grand compétiteur de Asterisk, SIPFoundry a commencé en 2004 et offre globalement les mêmes solutions qu'Asterisk.
+La grosse différence est que SIP n'est pas entièrement gratuit et open source, son budget commence à 495€/mois pour une utilisation professionnelle de 100 utilisateurs.
+
 ![ELASTIX_LOGO](https://zadarma.com/v2/img/integrations/elastix-ico.png)
 
-* Elastix
+* Elastix ;
 
-//Résumé
+Basé sur la plateforme Asterisk, Elastix offre un serveur de communication open source incluant une interface graphique, un service mail, fax et un fonction de collaboration. C'est un gros plus sur le marché entreprenariale. L'outil est entièrement gratuit pour l'usage personnel ou commercial.
+Son but est de regrouper les meilleures caractéristiques d'Asterisk en une interface facile à utiliser  
+
 
 ## Choix et justification de la solution
 
@@ -49,3 +55,9 @@ Les besoins sont les suivants ;
 - [ ] ...
 
 - [ ] ...
+
+## Sources
+
+_https://getvoip.com/blog/2016/09/23/best-open-source-pbx-software/_
+
+
