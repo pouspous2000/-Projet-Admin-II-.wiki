@@ -2,7 +2,7 @@ _Editeur : Cécile Bonnet_
 
 # Besoins Techniques
 
-"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe 
+"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. 
 
 # Solutions Envisageables
 
@@ -10,16 +10,16 @@ _Editeur : Cécile Bonnet_
 <summary> Bind9 </summary>
 
 ### Introduction. 
-Bind9 est une implémentation du protocole DNS qui a été développé uniquement pour des systèmes de type UNIX. C'est le serveur le plus utilisé d'internet. Il fournit des services de résolution de noms à l'aide d'un démon et contient un utilitaire d'administration. 
+Bind9 est une implémentation du protocole DNS qui a été développé uniquement pour des systèmes de type UNIX. C'est le serveur le plus utilisé d'internet. Il fournit des services de résolution de nom en démon et contient un utilitaire d'administration. 
 
 ### Avantages 
 * Il est Open Source.
-* Il reconnais par défaut les adresses IpV4 mais peut être configuré en IpV6.
+* Il reconnait par défaut les adresses IpV4 mais peut être configuré en IpV6.
 * Il possède une grosse communauté ce qui génère une grosse documentation et des réponses rapides aux questions. 
 * Il peut être configuré comme serveur Résolveur ou Autoritaire. 
 
 ### Inconvénients 
-* Il est reconnu pour avoir eu des failles de sécurités par le passé qui ont été comblés. 
+* Il est reconnu pour avoir eu des failles de sécurités par le passé (qui ont été comblés). 
 * Il gère mal la gestion des vues. 
 </details>
 
@@ -88,8 +88,8 @@ MaraDNS est une implémentation de système de noms de domaine open source. Il p
 
 # Choix et Justification 
 
-Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord car il a été spécialement développé pour UNIX ce qui le rend particulièrement adéquate pour être configuré sur un VPS Debian qui tourne sous Linux. Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. De plus, c'est une technologie qui est maitrisé puisqu'elle a été étudié dans le cadre du cours d'admin. Et finalement parce que Bind est une référence en matière de service DNS. 
-Les inconvénients restent minimes puisque les problèmes de sécurités ont été comblés avec la version Bind9 qui est une réécriture complète et la gestion des vues ne sera pas utilisé lors de ce projet. 
+Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord car il a été spécialement développé pour UNIX ce qui le rend particulièrement adéquate pour être configuré sur un VPS Debian qui tourne sous Linux. Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. Et finalement parce que Bind est une référence en matière de service DNS. 
+Les inconvénients restent minimes puisque les problèmes de sécurité ont été comblé avec la version Bind9 qui est une réécriture complète et la gestion des vues ne sera pas utilisé lors de ce projet. 
 
 
 # Configuration 
