@@ -33,8 +33,7 @@ Les employés de l'entreprise devront envoyer des mails aux clients mais égalem
 C'est un serveur où seront stocké l'ensemble des informations qui sont mises à disposition des utilisateurs. Il permet d'administrer le réseau, gérer l'accès, les information et la base de données. 
 
 
-
-* ## Sources
+# Sources
 
 https://erp.ooreka.fr/comprendre/serveur-erp
 https://www.journaldunet.fr/web-tech/dictionnaire-du-webmastering/1203373-dns-serveur-dns-domain-name-system-definition-traduction/
