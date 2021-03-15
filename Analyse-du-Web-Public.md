@@ -75,6 +75,8 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 
 - [ ] Lier le domaine de chaque site déjà existant au serveur web
 
+- [ ] Implémenter le server ERP web uniquement pour les utilisateurs internes à l'entreprise
+
 - [ ] Limiter l'accès au domain b2b aux revendeurs
 
 - [ ] Autoriser l'accès au site vitrine à tout le monde
