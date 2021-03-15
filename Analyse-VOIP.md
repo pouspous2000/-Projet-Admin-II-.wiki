@@ -29,7 +29,7 @@ Les besoins sont les suivants ;
 
 * Sipxcom ;
 
-![ELASTIX_LOGO](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Isotipo-elastix.png/220px-Isotipo-elastix.png)
+![ELASTIX_LOGO](https://zadarma.com/v2/img/integrations/elastix-ico.png)
 
 * Elastix
 
