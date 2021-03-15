@@ -87,4 +87,6 @@ _https://community.spiceworks.com/topic/605537-freepbx-vs-elastix_
 
 _https://doc.ubuntu-fr.org/asterisk_
 
+//ne pas utiliser la GUI de astersik
+
 
