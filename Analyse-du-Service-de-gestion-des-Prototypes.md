@@ -12,6 +12,10 @@ _Editeur : Cécile Bonnet_
 ### Adressage IP du Schéma 
 ![adressage Ip](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Capture%20d%E2%80%99%C3%A9cran%202021-03-15%20%C3%A0%2000.34.59.png)
 
+***
+
+Pour notre réseau, nous avons choisi un réseau privé 10.0.0.0/27. 
+Pour les machines (Téléphones VoIp, Ordinateurs de bureau, Serveurs) Nous avons dédié une plage d'adresse privé (10.0.0.0/28) qui sera utilisé pour attribuer des adresses fixes. Pour les personnes qui bougent comme les commerciaux qui n'ont pas de postes fixes, nous allons implémenter un serveur DHCP qui possèdera une pool d'adresse privé (10.0.1.0/28)
 ## Explication du schéma réseau
 
 Le schéma est définie en 3 zones principales 
@@ -21,7 +25,8 @@ Le schéma est définie en 3 zones principales
 >* **Le SOA externe** :Il permet de joindre des services en dehors du réseau interne.
 >* **Le serveur Mail** :Il transfert des messages d'un serveur mail à un autre et doit pouvoir être joint depuis internet et depuis le réseau interne.
 >* **Le serveur VoIp** :Il permet de passer des appels via Internet. Il doit être joignable depuis l'intérieur du réseau et depuis l'extérieur du réseau. 
-2) **Secured Zone** : La zone de sécurité est une zone réservé aux utilisateurs du réseau interne. On y retrouve les serveurs qui ne sont accessible iniquement dans le réseau interne. <br>Dans notre sous-réseau on y retrouve : <br>
+2) **Secured Zone** : La zone de sécurité est une zone réservé aux utilisateurs du réseau interne. On y retrouve les serveurs qui ne sont accessible iniquement dans le réseau interne. <br>
+Dans notre sous-réseau on y retrouve : <br>
 >* **Le SOA interne** :Il va permettre de joindre des services propre au réseau interne. 
 >* **Le serveur ERP** : Il possède les pages du site de gestion ERP. * _La base de donnée_ : Elle contient toutes les datas des 3 sites web de la société et est protégée par le firewall qui ne laisse passer que les demandes émanant du server mail uniquement.
 >* **Le serveur DHCP** : Le serveur DHCP distribue des adresses sur une ou des plages données aux composants n'ayant pas déjà une adresses Ip fixe.
