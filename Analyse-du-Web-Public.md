@@ -95,4 +95,4 @@ _https://www.webdevelopersnotes.com/web-servers-list_
 _https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/#Les-avantages-et-inconvenients-dApache_
 
 
-//mieux définir les besoins techniques , changer TOMCAT par un plus efficace
+//mieux définir les besoins techniques , changer TOMCAT par un plus efficace. Parler du reverse proxy, lequel ?
