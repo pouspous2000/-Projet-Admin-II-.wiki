@@ -62,3 +62,5 @@ https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-3984085
 http://www.ordinateur.cc/r%C3%A9seaux/Autre-R%C3%A9seaux-informatiques/78896.html
 
 https://fr.wikipedia.org/wiki/Serveur_web
+
+https://www.webdevelopersnotes.com/web-servers-list
