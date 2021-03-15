@@ -4,10 +4,10 @@ _Editeur : Cécile Bonnet_
 
 ## Représentation du réseau interne et externe du magasin Woody Toys
 
-![Schéma ]()
+![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Sch%C3%A9ma%20R%C3%A9seau%20de%20la%20Soci%C3%A9t%C3%A9%20.png)
 
 ### Légende du schéma
-![Légende]()
+![Légende](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/L%C3%A9gende%20du%20sch%C3%A9ma%20.png)
 
 ### Adressage IP du Schéma 
 ![adressage Ip]()
