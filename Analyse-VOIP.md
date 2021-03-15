@@ -52,8 +52,8 @@ La téléphonie sur IP ne nécéssite plus non plus de cablage spécifique, tout
 
 ### Comparatif avec les autres solutions
 
-Peu de comparatif existe entre les différentes solutions proposées mais globalement, Asterisk + freePBX est la meilleurs alternative car il possède moins de vulnérabilité du côté de la sécurité. De plus son interface graphique est la mieux réalisée. FreePBX est régulièrement mis à jour et possède une communauté beaucoup plus développée.
-Elastix semble également avoir une limitation qui est de 8 appels SIM gratuit pour 25 utilisateurs ais ce chiffre tend à changer des les mois (années?) qui suivent.
+Peu de comparatif existe entre les différentes solutions proposées mais globalement, Asterisk + freePBX est la meilleurs alternative car il possède moins de vulnérabilités du côté de la sécurité. De plus son interface graphique est la mieux réalisée. FreePBX est régulièrement mis à jour et possède une communauté beaucoup plus développée.
+Elastix semble également avoir une limitation qui est de 8 appels SIM gratuits pour 25 utilisateurs mais ce chiffre tend à changer des les mois (années?) qui suivent.
 Une grosse différence avec SIPFoundry est la différence de prix non négligeable (gratuit pour Asterisk et à partir de 500€/mois pour SIPF).
 
 # Configuration du service
