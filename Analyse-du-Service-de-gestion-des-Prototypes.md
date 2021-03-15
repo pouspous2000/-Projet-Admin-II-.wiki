@@ -38,10 +38,10 @@ Le schéma est définie en 3 zones principales
 
 ### Répartition 
 
-Pour la répartition des services, nous sommes partie du principe qu'une panne ne pouvait pas endommager l'ensemble du réseau. Nous avons donc séparé les services en 3 groupes. 
-Le VPS de **Cécile** contient les services nécessaires à assurer la visibilité du site sur le web. 
-Le VPS de **Noelle** contient les services nécessaires à assurer la communication au sein de l'entreprise. 
-Le VPS de **Aurélien** contient le service nécessaire à l'attribution dynamique des adresses IP. Si il tombe, les conséquences seront minimes. 
+Pour la répartition des services, nous sommes partie du principe qu'une panne ne pouvait pas endommager l'ensemble du réseau. Nous avons donc séparé les services en 3 groupes. <br>
+Le VPS de **Cécile** contient les services nécessaires à assurer la visibilité du site sur le web. <br>
+Le VPS de **Noelle** contient les services nécessaires à assurer la communication au sein de l'entreprise. <br>
+Le VPS de **Aurélien** contient le service nécessaire à l'attribution dynamique des adresses IP. Si il tombe, les conséquences seront minimes. <br>
 
 ### Sécurisation 
 
