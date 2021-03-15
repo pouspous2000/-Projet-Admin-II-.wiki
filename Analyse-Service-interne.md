@@ -28,13 +28,21 @@ Avec l'installation d'un serveur mail, le service de messagerie attribuera à ch
 
 Les employés de l'entreprise devront envoyer des mails aux clients mais également en récupérer. Un service mail avec un serveur est donc nécessaire. 
 
-* ## Un service web
+* ## Un Serveur ERP
 
-C'est un service de ressource web qui répond à des requêtes sur Internet en utilisant le protocole HTTP. Il permet donc la communication avec Internet. Il permet également l'envoi de mail et hébergent des resources sur le Web.
-
-Un service web est nécessaire au sein de l'entreprise afin de donner accès au World Wide Web, d'envoyer des mails et d'héberger le site web de l'entreprise. 
+C'est un serveur où seront stocké l'ensemble des informations qui sont mises à disposition des utilisateurs. Il permet d'administrer le réseau, gérer l'accès, les information et la base de données. 
 
 
 
+* ## Sources
 
-## Choix et justification de la solution choisie
+https://erp.ooreka.fr/comprendre/serveur-erp
+https://www.journaldunet.fr/web-tech/dictionnaire-du-webmastering/1203373-dns-serveur-dns-domain-name-system-definition-traduction/
+https://www.commentcamarche.net/contents/517-le-protocole-dhcp
+
+
+
+
+
+
+
