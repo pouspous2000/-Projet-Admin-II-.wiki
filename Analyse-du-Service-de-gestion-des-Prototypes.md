@@ -18,10 +18,7 @@ _Editeur : Cécile Bonnet_
     * Hangar 10.1.4.0/24 <br>
     * Comptabilité 10.1.5.0/24 <br>
 
-***
 
-Pour notre réseau, nous avons choisi un réseau privé 10.0.0.0/23. 
-Pour les machines (Téléphones VoIp, Ordinateurs de bureau, Serveurs) Nous avons dédié une plage d'adresse privé (10.0.0.0/24) qui sera utilisé pour attribuer des adresses fixes. Pour les personnes qui bougent comme les commerciaux qui n'ont pas de postes fixes, nous allons implémenter un serveur DHCP qui possèdera une pool d'adresse privé (10.0.1.0/24)
 ## Explication du schéma réseau
 
 Le schéma est définie en 3 zones principales 
