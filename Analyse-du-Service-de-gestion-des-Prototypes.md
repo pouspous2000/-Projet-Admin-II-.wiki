@@ -4,13 +4,19 @@ _Editeur : Cécile Bonnet_
 
 ## Représentation du réseau interne et externe du magasin Woody Toys
 
-![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Sch%C3%A9ma%20R%C3%A9seau%20de%20la%20Soci%C3%A9t%C3%A9%20.png)
-
-### Légende du schéma
-![Légende](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/L%C3%A9gende%20du%20sch%C3%A9ma%20.png)
+![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Capture%20d%E2%80%99e%CC%81cran%202021-03-16%20a%CC%80%2010.25.36.png)
 
 ### Adressage IP du Schéma 
-![adressage Ip]()
+Réseau Interne 172.16.0.0/24
+Réseau Externe 10.0.0.0/16
+* Trusted Zone : 10.0.0.0/24
+* LAN : 10.1.0.0/16 <br>
+- Direction : 10.1.0.0/24 <br>
+- Secretaria : 10.1.1.0/24 <br>
+- Commerciaux : 10.1.2.0/24 <br>
+- Atelier : 10.1.3.0/24 <br>
+- Hangar : 10.1.4.0/24 <br>
+- Comptabilité : 10.1.5.0/24 <br>
 
 ***
 
