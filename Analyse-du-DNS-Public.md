@@ -2,7 +2,7 @@ _Editeur : Cécile Bonnet_
 
 # Besoins Techniques
 
-"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. 
+"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. Il travaillera en parallèle avec un serveur DNS interne.  
 
 # Solutions Envisageables
 
@@ -88,18 +88,20 @@ MaraDNS est une implémentation de système de noms de domaine. Il peut être co
 
 # Choix et Justification 
 
-Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord car il a été spécialement développé pour UNIX ce qui le rend particulièrement adéquate pour être configuré sur un VPS Debian qui tourne sous Linux. Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. Et finalement parce que Bind est une référence en matière de service DNS. 
+Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord . Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. Et finalement parce que Bind est une référence en matière de service DNS. 
 Les inconvénients restent minimes puisque les problèmes de sécurité ont été comblé avec la version Bind9 qui est une réécriture complète et la gestion des vues ne sera pas utilisé lors de ce projet. 
 
 
 # Configuration 
-
-1. Initialiser un container Docker.
-2. Installer le serveur DNS Bind. 
-3. Déclarer les zones (correspondant au domaine externe) gérés sur ce serveur DNS.
-4. Créer un fichier pour chaque zone déclaré. 
-5. Déclaration du sous-domaine au domaine parent (délégation)
-6. Vérification du fonctionnement. 
+1. Installer le serveur DNS Bind. 
+2. Déclarer les zones (correspondant au domaine externe) gérés sur ce serveur DNS.
+3. Créer un fichier pour chaque zone déclaré: 
+* Ressource Record Name Serveur. 
+* Ressource Record Site Web Public. 
+* Ressource Record Mail Exchanger.
+* Ressource Record SRV.
+4. Déclaration du sous-domaine au domaine parent (délégation)
+5. Vérification du fonctionnement. 
  
 # Sources
 
