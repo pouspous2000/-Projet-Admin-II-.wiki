@@ -7,16 +7,16 @@ _Editeur : Cécile Bonnet_
 ![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Capture%20d%E2%80%99e%CC%81cran%202021-03-16%20a%CC%80%2010.25.36.png)
 
 ### Adressage IP du Schéma 
-Réseau Interne 172.16.0.0/24
-Réseau Externe 10.0.0.0/16
+Réseau Interne 172.16.0.0/24 <br>
+Réseau Externe 10.0.0.0/16 <br>
 * Trusted Zone : 10.0.0.0/24
 * LAN : 10.1.0.0/16 <br>
-- Direction : 10.1.0.0/24 <br>
-- Secretaria : 10.1.1.0/24 <br>
-- Commerciaux : 10.1.2.0/24 <br>
-- Atelier : 10.1.3.0/24 <br>
-- Hangar : 10.1.4.0/24 <br>
-- Comptabilité : 10.1.5.0/24 <br>
+> Direction : 10.1.0.0/24 <br>
+> Secretaria : 10.1.1.0/24 <br>
+> Commerciaux : 10.1.2.0/24 <br>
+> Atelier : 10.1.3.0/24 <br>
+> Hangar : 10.1.4.0/24 <br>
+> Comptabilité : 10.1.5.0/24 <br>
 
 ***
 
