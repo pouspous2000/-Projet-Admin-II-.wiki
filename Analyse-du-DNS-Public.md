@@ -96,10 +96,10 @@ Les inconvénients restent minimes puisque les problèmes de sécurité ont ét�
 1. Installer le serveur DNS Bind. 
 2. Déclarer les zones (correspondant au domaine externe) gérés sur ce serveur DNS.
 3. Créer un fichier pour chaque zone déclaré: 
-* Ressource Record Name Serveur. 
-* Ressource Record Site Web Public. 
-* Ressource Record Mail Exchanger.
-* Ressource Record SRV.
+   * Ressource Record Name Serveur. 
+   * Ressource Record Site Web Public. 
+   * Ressource Record Mail Exchanger.
+   * Ressource Record SRV.
 4. Déclaration du sous-domaine au domaine parent (délégation)
 5. Vérification du fonctionnement. 
  
