@@ -34,6 +34,8 @@
 *  <a href = ""> Documentation du Service Gestion du Prototype <a>
 *  <a href = ""> Sécurisation du Service de Gestion du Prototype <a><br>
 
+# **Schéma Réseau de l'entreprise** <br>
+* <a href ="https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Sch%C3%A9ma-R%C3%A9seau-de-L'entrprise">Schéma et Explication <a><br>
 
 
 
