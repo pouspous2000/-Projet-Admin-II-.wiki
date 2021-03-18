@@ -1,7 +1,7 @@
 # Besoins Techniques
 
-"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. Il travaillera en parallèle avec un serveur DNS interne. (voir [Services Internes](https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-Service-interne))
-
+"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => La solution est d'implémenter un DNS externe qui devra traiter avec la zone public afin de relayer dans le réseau interne les adresses nécessaires pour joindre l'extérieure du réseau. Dans le même temps un DNS interne ne sera chargé que de connaitre les adresses du réseau interne (voir  [Services Internes](https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-Service-interne)).
+ 
 # Solutions Envisageables
 
 <details>
