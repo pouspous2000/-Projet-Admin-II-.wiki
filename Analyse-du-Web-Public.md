@@ -1,5 +1,8 @@
 # Besoins techniques
 ***
+
+### Description
+
 Le client souhaiterait 3 sites web différents. A savoir que pour chacun de ces sites, une code sources à déjà été écrit ;
 
 * **Outil ERP web**
@@ -14,6 +17,8 @@ Site web qui servira pour toutes les personnes qui tentent d'accéder au site de
 * **Site de vente en ligne B2B (b2b.woodytoys.be)**
 
 Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et possède également un code préexistant en PHP/MySQL
+
+### Tâches Techniques
 
 # Solutions envisageables
 ***
