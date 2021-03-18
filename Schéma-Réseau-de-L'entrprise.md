@@ -2,7 +2,7 @@
 
 ## Représentation du réseau interne et externe du magasin Woody Toys
 
-![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Capture%20d%E2%80%99e%CC%81cran%202021-03-16%20a%CC%80%2010.25.36.png)
+![Schéma ](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/She%CC%81ma%20d'entreprise.png)
 
 ### Adressage IP du Schéma 
 * Réseau Interne 172.16.0.0/24 <br>
