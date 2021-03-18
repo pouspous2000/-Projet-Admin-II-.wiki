@@ -59,7 +59,8 @@ C'est un serveur très économique en ressources. Utilisé nativement sous Linux
 ### Pourquoi Apache Web Server ?
 
 Nous avons décider d'utiliser Apache Web Server pour notre serveur web car premièrement c'est le serveur web le plus utilisé dans le monde, son potentiel n'est donc plus à démontrer. Mais ce n'est pas tout, Apache est avant tout open source, même dans le domaine commerciale ce qui réduira grandement le coût du développement. Apache se dit aussi très stable et fiable et qui déploie régulièrement des mises à jours et des correctifs de sécurité. Il fonctionne tout aussi bien sur Windows que sur Unix (nous sommes sous Unix dans notre cas). Et dernière chose, Apache Web Server possède une très grande communauté, il n'est donc pas difficile de trouver de la documentation / de l'aide sur ce que l'on veut.
-Malgré tous ces points positifs Apache a quelques désavantages (qui n'auront que très peu d'impacts sur le projet). Il rencontre quelques soucis lors d'un trafic très élevé sur le site web, mais dans notre cas, le trafic ne sera pas aussi important que pour générer un tel problème. Et enfin, Apache possède tellement d'options de configuration, qu'une sur-configuration pourrait mener à des failles dans la sécurité. Nous tâcherons de limiter nos configuration au nécessaire pour éviter ce problème.
+Malgré tous ces points positifs Apache a quelques désavantages (qui n'auront que très peu d'impacts sur le projet). Il rencontre quelques soucis lors d'un trafic très élevé sur le site web, mais dans notre cas, le trafic ne sera pas aussi important que pour générer un tel problème. Et enfin, Apache possède tellement d'options de configuration, qu'une sur-configuration pourrait mener à des failles dans la sécurité. Nous tâcherons de limiter nos configuration au nécessaire pour éviter ce problème. 
+Enfin, Apache Web Server dispose d'une configuration pour gérer un serveur reverse-proxy qui devra être placé en frontal du serveur web afin d'optimiser la sécurité sur celui-ci étant donné que des accès depuis l'extérieur seront fréquents sur les sites web de l'entreprise.
 
 ### Comparatif avec les autres solutions 
 
@@ -90,7 +91,7 @@ les deux sites, il n'est pas nécessaire de se focaliser autant sur la vitesse.
 
 - [ ] Limiter l'accès au domaine b2b aux revendeurs
 
-- [ ] Installer un proxy inverse afin de sécuriser le serveur web des menaces externes
+- [ ] Installer un proxy inverse sous Apache afin de sécuriser le serveur web des menaces externes
 
 # Sources
 
