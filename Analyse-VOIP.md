@@ -21,10 +21,10 @@ Les besoins sont les suivants ;
 
 ![ASTERIS_LOGO](https://assets.goodfirms.co/software/general/asterisk.png)
 
-* Asterisk + FreePBX (GUI) ;
+* Asterisk ;
 
 Le plus connu dans le domaine du VoIP open source, considéré comme le standard. Utilisé a travers le monde entier, Asterisk continue d'évoluer chaque année.
-Asterisk va de pair avec PBX (interface graphique) qui inclut un menu avec une voix interactive, distribution automatique des appels, appels en conférences et le voicemail classique. Asterisk sait transformer tous les ordinateurs en un serveur de communication. Compatible avec la plupart des systèmes d'opérations.
+Asterisk va de pair avec PBX (interface graphique) qui inclut un menu avec une voix interactive, distribution automatique des appels, appels en conférences et le voicemail classique. Asterisk sait transformer tous les ordinateurs en un serveur de communication. Compatible avec la plupart des systèmes d'opérations. Attention que la GUI de Asterisk ne sera pas utilisée dans le cadre de ce projet.
 
 ![SIPXCOM_LOGO](https://assets.goodfirms.co/software/general/sipxcom.png)
 
@@ -45,7 +45,7 @@ Son but est de regrouper les meilleures caractéristiques d'Asterisk en une inte
 
 ### Pourquoi Asterisk ?
 
-Nous avons choisi de travail avec Asterix et son interface graphique car en plus d'être le plus répandu dans le monde, Asterisk permet le télétravail, ce qui permettra aux commerciaux en déplacement de toujours être capable de contacter l'entreprise depuis l'extérieur grâce à un portable ou un smartphone. 
+Nous avons choisi de travail avec Asterix sans son interface graphique car en plus d'être le plus répandu dans le monde, Asterisk permet le télétravail, ce qui permettra aux commerciaux en déplacement de toujours être capable de contacter l'entreprise depuis l'extérieur grâce à un portable ou un smartphone. 
 Astérisk possède également des coûts très avantageux sur la vision globale. Les communications intersites sont gratuites et le boitier classique (qui est payant) est désormais remplacé par un logiciel directement implémenté sur le serveur et qui est entièrement gratuit.
 La maintenance est aussi beaucoup plus facile avec Asterisk, car la maintenance téléphonique est remplacée par de la maintenance informatique, beaucoup plus facile pour nous a gérer (et efficace!). L'administration est donc centralisée. 
 La téléphonie sur IP ne nécéssite plus non plus de cablage spécifique, tout repose sur le réseau informatique de l'entreprise.
@@ -55,6 +55,18 @@ La téléphonie sur IP ne nécéssite plus non plus de cablage spécifique, tout
 Peu de comparatif existe entre les différentes solutions proposées mais globalement, Asterisk + freePBX est la meilleurs alternative car il possède moins de vulnérabilités du côté de la sécurité. De plus son interface graphique est la mieux réalisée. FreePBX est régulièrement mis à jour et possède une communauté beaucoup plus développée.
 Elastix semble également avoir une limitation qui est de 8 appels SIM gratuits pour 25 utilisateurs mais ce chiffre tend à changer des les mois (années?) qui suivent.
 Une grosse différence avec SIPFoundry est la différence de prix non négligeable (gratuit pour Asterisk et à partir de 500€/mois pour SIPF).
+
+## Dialplan
+
+* Atelier : 10
+* Hanger : 20
+* Secrétariat : 30
+* Comptabilité 1 : 40
+* Comptabilité 2 : 41
+* Comptabilité 1 & 2 : 42
+* Commerciaux : 50
+* Commerciaux en déplacement : 51
+* Direction : 99
 
 # Configuration du service
 ***
