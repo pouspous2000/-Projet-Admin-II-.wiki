@@ -1,8 +1,6 @@
-_Editeur : Cécile Bonnet_
-
 # Besoins Techniques
 
-"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. Il travaillera en parallèle avec un serveur DNS interne. (voir  
+"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. Il travaillera en parallèle avec un serveur DNS interne. (voir [Services Internes](https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-Service-interne))
 
 # Solutions Envisageables
 
@@ -132,3 +130,5 @@ https://fr.wikipedia.org/wiki/OpenDNS<br>
 https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/<br>
 https://doc.ubuntu-fr.org/pdns<br>
 https://www.informatiweb-pro.net/admin-systeme/linux/debian-ubuntu-configurer-un-serveur-dns-bind.html<br>
+
+_Editeur : Cécile Bonnet_
