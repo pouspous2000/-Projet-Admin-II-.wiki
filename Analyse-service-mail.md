@@ -24,7 +24,7 @@ Apache James server de courriers open source utilisant les protocoles SMTP et PO
 
 * ## Postfix
 
-Postfix est un server mail permettant l'envoi de courriers en utilisant le protocole SMTP. Il a été conçu avec un système de sécurité de base. C'est un agent de transfère MTA. Il transfère les messages d'un serveur à un autre. Il a la capacité d'interroger un grand nombre de source d'informations externes. 
+Postfix est un server mail permettant l'envoi de courriers en utilisant le protocole SMTP. Il a été conçu avec un système de sécurité de base. En effet ses services sont coupés. C'est un agent de transfère MTA. Il transfère les messages d'un serveur à un autre. Il a la capacité d'interroger un grand nombre de source d'informations externes. 
 
 * ## Sendmail
 
@@ -33,52 +33,11 @@ Sendmail est encore un serveur mail open source qui se charge de l'envoi du cour
 
 * ## Exim
 
-Avantages :
-
-* Hautement configurable, permet la gestion de la politique de flux des courriers, permet à l’administrateur de décider qui envoie ou fait passer du courriel.
-* Permet de traiter des milliers de message en même temps.
-
-Désavantages :
-
-* Gère mal lorsqu’il y a une longue fil d’attente car il n’a pas la gestion de cette dernière
-* Ne permet pas de réceptionner des messages.
-* Non compatible avec Windows 
-
-* ## Qmail
-
-Avantages :
-
-* Possède des commandes simples et une bonne sécurité. 
-* Il gère en native le protocole SMTP. 
-
-Désavantages :
-
-* Les sources sont distribuées par beaucoup de monde qui ont avait l’autorisation.
-* Non compatible avec Windows
-* Ne procure pas le protocole POP
-
+C'est également un serveur mail hautement configurable, il permet la gestion de la politique de flux des courriers, permet à l’administrateur de décider qui envoie ou fait passer du courriel.
+Il a la capacité de traiter un grand nombre de courrier en même temps. Cependant Exim n'est pas sécurisé notamment car ses services ne sont pas séparés. 
 
 * ## Zimbra
-
-Avantages :
-
-* Comprend un serveur de messagerie et un serveur client Web
-* Possède un version open source
-* Fonctionne sous Linux, Mac 
-* Mysql MariaDB sont inclus
-* Permet d’envoyer et de réceptionner des messages électroniques 
-
-Désavantages :
-
-* Non compatible avec Windows.
-
-* ## Blue Mind
-
-Avantages :
-
-* Accessible via un navigateur y compris en mode déconnecté.
-* Permet l’envoi et la réception de messages (SMTP/POP/IMAP)
-
+Comprend un serveur de messagerie et un serveur client Web. Il possède une version open source. Zimbra se charge de délivrer et des réceptionner des messages.
 
 # Choix et justification
 
@@ -95,6 +54,7 @@ https://ftp.traduc.org/doc-vf/gazette-linux/html/2009/158/lg158-D.html
 http://www.chicoree.fr/w/Premiers_pas_avec_Apache_James
 http://www.postfix.org/linuxjournal.200010/index.html
 https://www.cert.ssi.gouv.fr/avis/CERTA-2003-AVI-034/
+https://www.debian-fr.org/t/serveur-de-messagerie-exim-ou-postfix/29692/2
 
 # Configuration
 ***
@@ -102,5 +62,9 @@ https://www.cert.ssi.gouv.fr/avis/CERTA-2003-AVI-034/
 - Télécharger Apache James
 - Installer Apache James
 - Configurer Apache James
-- Lancer le serveur
-- Créer un utilisateur
+- Lancer le serveur via la commande
+- Créer un utilisateur et le configurer via 
+- Configurer l'adresse ip du serveur DNS
+- configurer les serveurs SMTP et POP
+
+https://nozaki.me/roller/kyle/entry/setting-up-apache-james-mail
