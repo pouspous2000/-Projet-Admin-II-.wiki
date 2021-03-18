@@ -50,6 +50,8 @@ https://erp.ooreka.fr/comprendre/serveur-erp
 https://www.journaldunet.fr/web-tech/dictionnaire-du-webmastering/1203373-dns-serveur-dns-domain-name-system-definition-traduction/
 https://www.commentcamarche.net/contents/517-le-protocole-dhcp
 https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/enregistrement-soa/
+http://www.linux-france.org/prj/edu/archinet/systeme/ch28.html
+https://erp.ooreka.fr/comprendre/marche-erp
 
 
 # Configuration
