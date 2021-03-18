@@ -15,6 +15,7 @@
     * Atelier 10.1.3.0/24 <br>
     * Hangar 10.1.4.0/24 <br>
     * Comptabilité 10.1.5.0/24 <br>
+  * Forwarder : 10.2.0.0/24
 
 
 ## Explication du schéma réseau
