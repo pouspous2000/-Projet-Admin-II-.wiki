@@ -1,11 +1,16 @@
 # Besoins techniques
 ***
 
-L'entreprise souhaite disposer d'un service mail afin de permettre à son personnel d'envoyer et de recevoir des mails. 
-Elle possède le nom de domaine woodytoys.be. L'adresse mail de chaque personne se présentera comme suite; nom.prenom@woodytoys.be.
-Elle souhaite également avoir des adresses mails génériques: 
-— contact@woodytoys.be, redirigée chez la secrétaire
-— b2b@woodytoys.be, redirigée sur les commerciaux.
+    L'entreprise souhaite disposer d'un service mail afin de permettre à son personnel d'envoyer et de recevoir des mails. 
+Afin de mettre le service en marche, il nous faut tout d'abord créer un serveur mail. Nous aurons besoin d'un nom de domaine à partir du quel nous pourrons créer les adresses mail des différentes personnes travaillant au sein de l'entreprise. Ce nom de domaine est fournit par l'entreprise; woodytoys.be.
+Les adresses électroniques de chaque personne se présenteront comme suit: nom.prenom@woodytoys.be. Il existera également des adresses génériques, un qui redirige vers la secrétaire: contact@woodytoys.be et un pour les commerciaux: b2b@woodytoys.be.
+
+    Deux protocoles devront être présents, un protocole d'envoie de courrier et un protocole de récupération ou D'accès.  
+Nous utiliseront le protocole SMTP qui sert à transférer le courrier sur un serveur mail de destination. Le port 25 lui est réservé. 
+Pour la récupération de courrier il existe deux protocoles: POP et IMAP. Le protocole POP (Post Office Protocol) sert à récupérer des messages électroniques depuis un serveur et les stocke en local, il utilise le port 110. Le IMAP (Internet Message Access Protocol) sert à accéder aux messages sous le port 143 pour les versions IMAP2 et IMAP4, 220 pour IAMP3 ou encore 993 pour IMAPS. 
+
+Il faut noter que ces trois protocoles utilise le protocole de transfère TCP. 
+
 
 # Solutions envisageables
 ***
