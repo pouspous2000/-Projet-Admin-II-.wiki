@@ -20,12 +20,15 @@ Il nous faudra dans un premier temps créer un serveur mail, avec un accès au s
 
 * ## Apache James
 
-Avantage:
+Apache James server de courriers open source utilisant les protocoles SMTP et POP. Il permet de filtrer les messages, et de les classer. 
 
-* Open source
-* Contient les protocoles SMTP (protocole de communication) et POP3 (protocole de récupération de messagerie). C’est    un serveur qui possède la fonctionnalité d’envoyer et de recevoir des messages électronique. 
-* Permet aux utilisateurs d’écrire ou de coder leur mails avec des bases de données.
-* Compatible avec Linux, Mac OS et Windows
+* ## Postfix
+
+Postfix est un server mail permettant l'envoi de courriers en utilisant le protocole SMTP. Il a été conçu avec un système de sécurité de base. C'est un agent de transfère MTA. Il transfère les messages d'un serveur à un autre. Il a la capacité d'interroger un grand nombre de source d'informations externes. 
+
+* ## Sendmail
+
+Sendmail est encore un serveur mail open source qui se charge de l'envoi du courrier utilisant le protocole SMTP. Il permet de configurer des filtres. Cependant, son défaut est qu'il est remarquable par sa lenteur. Il a une autre vulnérabilité dans son analyse d'en-tête ceci permet à un utilisateur malveillant d'exécuter un code arbitraire via l'envoi d'un mail. 
 
 
 * ## Exim
@@ -90,6 +93,8 @@ https://docs.tipimail.com/fr/integrate/smtp/servers/exim/
 https://cr.yp.to/qmail.html
 https://ftp.traduc.org/doc-vf/gazette-linux/html/2009/158/lg158-D.html
 http://www.chicoree.fr/w/Premiers_pas_avec_Apache_James
+http://www.postfix.org/linuxjournal.200010/index.html
+https://www.cert.ssi.gouv.fr/avis/CERTA-2003-AVI-034/
 
 # Configuration
 ***
