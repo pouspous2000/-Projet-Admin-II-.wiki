@@ -2,7 +2,7 @@ _Editeur : Cécile Bonnet_
 
 # Besoins Techniques
 
-"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. Il travaillera en parallèle avec un serveur DNS interne.  
+"_S'assurer que les postes puissent bénéficier d’un accès aux services internes et **externes**_" => Implémentation d'un serveur DNS externe qui permettra d'être joint de l'extérieur (accès aux sites web du client) et de pouvoir relayer les demandes du réseau interne vers l'extérieur. Il travaillera en parallèle avec un serveur DNS interne. (voir  
 
 # Solutions Envisageables
 
