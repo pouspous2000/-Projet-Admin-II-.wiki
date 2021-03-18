@@ -46,7 +46,7 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
  
 Le plus populaire et open source serveur web dans le monde. Developpé par Apache Software Foundation. Le server web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Presque 60% des serveurs web tournent sous APACHE web server. 
 
-![HTTPD_LOGO](https://www.lighttpd.net/)
+![HTTPD_LOGO](https://seeklogo.com/images/L/lighttpd-logo-FD77D5826D-seeklogo.com.png)
 
 *Lighttpd Web Server
 
