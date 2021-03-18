@@ -1,6 +1,5 @@
 # Besoins techniques
 ***
-
     L'entreprise souhaite disposer d'un service mail afin de permettre à son personnel d'envoyer et de recevoir des mails. 
 Afin de mettre le service en marche, il nous faut tout d'abord créer un serveur mail. Nous aurons besoin d'un nom de domaine à partir du quel nous pourrons créer les adresses mail des différentes personnes travaillant au sein de l'entreprise. Ce nom de domaine est fournit par l'entreprise; woodytoys.be.
 Les adresses électroniques de chaque personne se présenteront comme suit: nom.prenom@woodytoys.be. Il existera également des adresses génériques, un qui redirige vers la secrétaire: contact@woodytoys.be et un pour les commerciaux: b2b@woodytoys.be.
