@@ -1,11 +1,11 @@
+# **Schéma Réseau de l'entreprise** <br>
+* <a href ="https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Sch%C3%A9ma-R%C3%A9seau-de-L'entrprise">Schéma et Explication <a><br>
+
 # **Service DNS Public** <br>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-du-DNS-Public"> Analyse du DNS Public<a>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Etat-de-configuration-du-DNS-Public"> Etat de configuration du DNS Public <a>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Documentation-du-DNS-Public"> Documentation du DNS Public <a>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/S%C3%A9curisation-du-DNS-Public"> Sécurisation du DNS Public <a><br>
-
-# **Schéma Réseau de l'entreprise** <br>
-* <a href ="https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Sch%C3%A9ma-R%C3%A9seau-de-L'entrprise">Schéma et Explication <a><br>
 
 # **Service Web public** <br>
 *  <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-du-Web-Public"> Analyse du Web public<a>
