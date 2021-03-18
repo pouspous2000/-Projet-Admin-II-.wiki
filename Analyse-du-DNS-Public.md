@@ -88,7 +88,7 @@ MaraDNS est une implémentation de système de noms de domaine. Il peut être co
 
 # Choix et Justification 
 
-Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord . Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. Et finalement parce que Bind est une référence en matière de service DNS. 
+Après réflexion, notre choix s'est porté sur Bind9. Pourquoi ? D'abord car c'est l'implémentation qui offre le plus de fonctionnalité (gestion IpV6, prend en charge toutes les configurations DNS de base, est pris en charge par la plupart des OS). Ensuite car il a au fil des années rassemblé une large communauté qui permet d'avoir accès à une large documentation sur le sujet. Et finalement parce que Bind est une référence en matière de service DNS. 
 Les inconvénients restent minimes puisque les problèmes de sécurité ont été comblé avec la version Bind9 qui est une réécriture complète et la gestion des vues ne sera pas utilisé lors de ce projet. 
 
 
