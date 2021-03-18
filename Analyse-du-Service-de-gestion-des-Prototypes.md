@@ -5,7 +5,7 @@ _Editeur : Cécile Bonnet_
 
 ## Représentation de la distribution des services sur les vps 
 
-![Prototype](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Capture%20d%E2%80%99e%CC%81cran%202021-03-18%20a%CC%80%2008.19.16.png)
+![Prototype](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Prototype.png)
 
 ## Explication du Prototype 
 
