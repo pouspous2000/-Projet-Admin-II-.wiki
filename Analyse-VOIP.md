@@ -77,11 +77,13 @@ Une grosse différence avec SIPFoundry est la différence de prix non négligeab
 
 - [ ] Installer Asterisk sur le VPS qui hébergera le server VoIP
 
-- [ ] Configurer Asterisk dans le fichier de config etc/asterisk/
+- [ ] Configurer Asterisk dans le fichier de config etc/asterisk/sip.conf
 
-- [ ] Configurer les différents utilisateurs de la ligne dans le fichier de config etc/asterisk/
+- [ ] Configurer les différents utilisateurs de la ligne dans le fichier de config etc/asterisk/users.conf
 
-- [ ] Configurer le Dialplan dans le fichier de config etc/asterisk/
+- [ ] Configurer le Dialplan dans le fichier de config etc/asterisk/extensions.conf
+
+- [ ] Configurer les boîtes vocales dans le fichier de config etc/asterisk/voicemail.conf
 
 - [ ] Configurer la langue par défaut en français
 
