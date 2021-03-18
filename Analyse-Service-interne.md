@@ -18,8 +18,10 @@ Pour avoir accès aux différents services, nous devons installer et configurer 
 
 * ## Un service DNS
 
-Il va permettre de traduire les noms de domaine en adresse ip. Soit le serveur DNS répond à la requête, soit il redirige vers un autre serveur. Un fichier pour chaque zone contient l'enregistrement DNS de chaque zone. Un record SOA sera utiles pour déterminer si le serveur interrogé est bien dans la zone. 
+Il va permettre de traduire les noms de domaine en adresse ip. Soit le serveur DNS répond à la requête, soit il redirige vers un autre serveur. Un fichier pour chaque zone contient l'enregistrement DNS de chaque zone. Un record SOA interne qui sera utiles pour déterminer si le serveur interrogé est bien dans la zone. 
 L'entreprise souhaite un site internet accessible dans l'url du navigateur des clients. Il est donc important de mettre à disposition un service DNS. De plus des serveurs SOA internes et externes pour l'accès aux différentes zones (zone DMZ et zone interne) ainsi qu'un résolve pour la communication entre les serveurs, seront nécessaires pour répondre aux requêtes. 
+
+Voir la section DNS pour plus de détail sur le service
 
 
 * ## Un serveur DHCP
@@ -35,6 +37,8 @@ Avec l'installation d'un serveur mail, le service de messagerie attribuera à ch
 
 Les employés de l'entreprise devront envoyer des mails aux clients mais également en récupérer. Un service mail avec un serveur est donc nécessaire. 
 
+Voir la section service mail pour plus de détails. 
+
 * ## Un Serveur ERP
 
 C'est un serveur où seront stocké l'ensemble des informations qui sont mises à disposition des utilisateurs. Il permet d'administrer le réseau, gérer l'accès, les information et la base de données. 
@@ -45,7 +49,28 @@ C'est un serveur où seront stocké l'ensemble des informations qui sont mises �
 https://erp.ooreka.fr/comprendre/serveur-erp
 https://www.journaldunet.fr/web-tech/dictionnaire-du-webmastering/1203373-dns-serveur-dns-domain-name-system-definition-traduction/
 https://www.commentcamarche.net/contents/517-le-protocole-dhcp
+https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/enregistrement-soa/
 
+
+# Configuration
+
+- Définir une plage d'adresse ip privés et publics et les distribuer entre les différents utilisateurs et machines. 
+- DNS:
+ * Installer le serveur DNS 
+ * Configurer les fichier zone file et zone name du serveur DNS
+
+- DHCP:
+ * Installer un serveur DHCP 
+ * Configurer le serveur DHCP à l'aide du fichier dhcpd.conf
+ * Créer un fichier d'inscription pour le DHCP
+ * Activer le serveur
+ * Ajouter les clients
+
+- Mail:
+ * Configurer les envoies et réceptions des mails.
+
+- ERP:
+ * Installer et configurer un ERP
 
 
 
