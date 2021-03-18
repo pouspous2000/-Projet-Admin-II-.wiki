@@ -1,5 +1,8 @@
 # Besoins techniques
 ***
+
+## Description 
+
 Le client aimerait que son entreprise ait un service téléphonie basé sur la téléphonie sur IP suivant le plan d'adressage disponible également sur le Wiki.
 Les besoins sont les suivants ;
 
@@ -14,7 +17,16 @@ Les besoins sont les suivants ;
 
 * Les employés disposent d'une boîte vocale
 
-# Solutions envisageables 
+## Tâches Techniques 
+
+* Implémenter le serveur VOIP
+* Protéger le serveur avec un firewall
+* Définir un Dialplan pour l'entreprise interne
+* Configurer un voicemail pour chaque compartiment
+* Réaliser les différentes connexions entre les compartiments selon les demandes du client
+* Autoriser les appels des commerciaux depuis l'extérieur vers l'intérieur de l'entreprise
+* Autoriser les appels externes vers certains compartiments internes en configurant le SOA externe
+
 ***
 
 ## Liste des solutions possibles
