@@ -64,7 +64,7 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 
 * NGINX aurait été mieux adapté pour un grand traffic sur le site web, car il ne rencontre pas de soucis lorsqu'il est face a un traffic élevé. De plus l'architectue de NGINX est basée sur les évènements et ne crée donc pas un nouveau processus pour chaque requête ce qui permet un répartition des requêtes beaucoup plus efficaces. Mais Apache Web Server sait se différencier sur sa configuration simple, ses nombreux modules et son environnement convivial.
 
-* Lighttpd Web Serverv est très rapide et consomme peut de ressources mais ce n'est pas essentiel dans le cadre de ce projet. Il supporte les applications en PHP. C'est un server web très populaire, simple, facile à utiliser et performant. 
+* Lighttpd Web Serveur est très rapide et consomme peut de ressources mais ce n'est pas essentiel dans le cadre de ce projet. Il supporte les applications en PHP. C'est un server web très populaire, simple, facile à utiliser et performant. 
 Utile aussi lorsqu'il y a beaucoup de connexions et permettre de grande performances pour les applications web. Mais au vu du traffic qu'il y aura sur 
 les deux sites, il n'est pas nécéssaire de se focaliser autant sur la vitesse.
 
@@ -104,6 +104,8 @@ _https://fr.wikipedia.org/wiki/Serveur_web_
 _https://www.webdevelopersnotes.com/web-servers-list_
 
 _https://www.hostinger.fr/tutoriels/quest-ce-quapache-serveur-web-apache/#Les-avantages-et-inconvenients-dApache_
+
+_https://www.tecmint.com/best-open-source-web-servers/_
 
 
 //mieux définir les besoins techniques , changer TOMCAT par un plus efficace. Parler du reverse proxy, lequel ?
