@@ -63,7 +63,7 @@ Une grosse différence avec SIPFoundry est la différence de prix non négligeab
 * Secrétariat : 30
 * Comptabilité 1 : 40
 * Comptabilité 2 : 41
-* Comptabilité 1 & 2 : 42
+* Comptabilité 1 || 2 : 42
 * Commerciaux : 50
 * Commerciaux en déplacement : 51
 * Direction : 99
