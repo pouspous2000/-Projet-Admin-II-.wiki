@@ -67,6 +67,7 @@ Une grosse différence avec SIPFoundry est la différence de prix non négligeab
 * Commerciaux : 50
 * Commerciaux en déplacement : 51
 * Direction : 99
+* Voicemail : 66
 
 # Configuration du service
 ***
