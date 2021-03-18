@@ -49,7 +49,7 @@ Le plus populaire et open source serveur web dans le monde. Developpé par Apach
 
 ![HTTPD_LOGO](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/httpd.png)
 
-*Lighttpd Web Server
+* Lighttpd Web Server
 
 Lighttpd Web Server est gratuit et opensource qui est spécifiquement utile pour les applications qui nécéssitent un grande rapidité.
 C'est un serveur très économique en ressource. Utilisé nativement sous Linux/Unix mais peut aussi être installé sous Windows.
