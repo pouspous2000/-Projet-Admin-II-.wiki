@@ -1,11 +1,18 @@
 # Besoins techniques
 ***
- L'entreprise souhaite un plan d'adressage IP pour son personnel avec des postes fixes. Ces postes doivent avoir accès aux services internes et externes. 
+Afin d'assurer toutes les fonctionnalités permettant le bon fonctionnement de l'entreprise il faut déployer un bon service interne. Ce service fournira des services séparés dont chacun aura sa tâche à réaliser. Ces services sont:
 
+- DNS afin de traduire les noms domaine afin d'établir les connexions vers les autres serveurs. Ce serveurs ont des fichiers zones. Les enregistrement SOA sont la base du serveur DNS. Un SOA interne est utiles pour les zone du service interne.
+
+- DHCP
+
+- Nous utiliserons également le serveur mail en interne. 
+
+- ERP
 
 # Solutions envisageables
 ***
-Pour avoir accès aux différents services, nous devons mettre en place des protocoles spécifiques. 
+Pour avoir accès aux différents services, nous devons installer et configurer les différents serveurs et mettre en place des protocoles spécifiques. 
 
 ## Liste des solutions 
 
