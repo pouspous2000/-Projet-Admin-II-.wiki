@@ -8,7 +8,7 @@ Le client souhaiterait 3 sites web différents. A savoir que pour chacun de ces 
 * **Outil ERP web**
  
 Un logiciel professionnel permettant de gérer un ensemble de processus au sein de l'entreprise afin de gérer plusieurs fonctions de gestion. Ce progiciel 
-doit uniquement être accessible sur le réseau interne de l'entreprise.
+doit uniquement être accessible sur le réseau interne de l'entreprise. (Concerne les services internes)
 
 * **Site web vitrine de leurs produits (www.woodytoys.be)**
 
@@ -19,6 +19,12 @@ Site web qui servira pour toutes les personnes qui tentent d'accéder au site de
 Site de vente en ligne qui doit être uniquement accessible aux revendeurs potentiels. Ce site est dynamique et possède également un code préexistant en PHP/MySQL
 
 ### Tâches Techniques
+
+1. Implémenter un serveur web
+1. Mettre en place un base de données MySQL pour chaque site
+1. Implémenter un outil qui pourra faire le rendu des sites en PHP sur le serveur
+1. Déployer le site www.woodytoys.be
+1. Déployer le site b2b.woodytoys.be
 
 # Solutions envisageables
 ***
@@ -40,13 +46,10 @@ Serveur web open source populaire qui inclut également un serveur proxy IMAP/PO
  
 Le plus populaire et open source serveur web dans le monde. Developpé par Apache Software Foundation. Le server web Apache peut être installé sur presque tous les systèmes d'opération comme Linux, Unix, Windows, Mac OS X et plus. Presque 60% des serveurs web tournent sous APACHE web server. 
 
+![HTTPD_LOGO](https://www.lighttpd.net/)
 
+*Lighttpd Web Server
 
-![TOMCAT_LOGO](https://www.webdevelopersnotes.com/hosting/apache-tomcat.gif)
-
-* APACHE Tomcat ;
-
-Apache Tomcat a été développé pour supporté des servlets (classe Java) et des scripts JSP (JavaServer Pages). Il peut toujours servir de serveur autonome. Souvent utilisé avec Apache HTTP web server ou tout autre webserver. C'est un serveur open source et tourne sous différents systèmes d'opérations
 
 ## Choix et justification de la solution choisie
 
@@ -59,7 +62,7 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 
 * NGINX aurait été miex adapté pour un grand traffic sur le site web, car il ne rencontre pas de soucis lorsqu'il est face a un traffic élevé. De plus l'architectue de NGINX est basée sur les évènements et ne crée donc pas un nouveau processus pour chaque requête ce qui permet un répartition des requêtes beaucoup plus efficaces. Mais Apache Web Server sait se différencier sur sa configuration simple, ses nombreux modules et son environnement convivial.
 
-* Tomcat a été spécifiquement conçu pour les applications en Java, comme ici nous utiliseront du PHP pour les pages dynamiques, il n'y avait pas beaucoup d'intérêts de l'utiliser, même si il est tout à fait compatible avec les autres langages. Il est donc moins efficace que AWS dans autre chose que JAVA. Il est également moins configurable que ses 2 autres rivaux.
+* 
 
 # Configuration
 ***
@@ -80,13 +83,12 @@ Malgré tous ces points positifs Apache à quelques désavantages (qui n'auront 
 
 - [ ] Lier le domaine de chaque site déjà existant au serveur web
 
-- [ ] Implémenter le server ERP web uniquement pour les utilisateurs internes à l'entreprise
-
-- [ ] Limiter l'accès au domain b2b aux revendeurs
+- [ ] Limiter l'accès au domaine b2b aux revendeurs
 
 - [ ] Autoriser l'accès au site vitrine à tout le monde
 
 - [ ] Autoriser l'accès au serveur web depuis Internet
+
 # Sources
 
 _https://www.zdnet.fr/guide-achat/quels-sont-les-serveurs-web-open-source-39840852.html_
