@@ -25,6 +25,7 @@ Site de vente en ligne qui doit être uniquement accessible aux revendeurs poten
 1. Implémenter un outil qui pourra faire le rendu des sites en PHP sur le serveur
 1. Déployer le site www.woodytoys.be
 1. Déployer le site b2b.woodytoys.be
+1. Installer un proxy inverse pour une meilleure sécurité et une meilleure gestion de la mémoire cache du serveur web
 
 # Solutions envisageables
 ***
@@ -89,9 +90,7 @@ les deux sites, il n'est pas nécéssaire de se focaliser autant sur la vitesse.
 
 - [ ] Limiter l'accès au domaine b2b aux revendeurs
 
-- [ ] Autoriser l'accès au site vitrine à tout le monde
-
-- [ ] Autoriser l'accès au serveur web depuis Internet
+- [ ] Installer un proxy inverse afin de sécuriser le serveur web des menaces externes
 
 # Sources
 
