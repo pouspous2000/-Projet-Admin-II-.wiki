@@ -36,7 +36,7 @@ Pour avoir accès aux différents services, nous devons installer et configurer 
 ## Liste des solutions 
 
 
-
+pour des voir section analyse DNS (attention bien comparer l'interne et externe et voir si ce sont les mêmes besoins)
 
 # Sources
 
