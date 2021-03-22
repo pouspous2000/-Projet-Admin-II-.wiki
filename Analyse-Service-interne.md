@@ -22,7 +22,7 @@ Avec l'installation d'un serveur mail, le service de messagerie attribuera à ch
 
 Les employés de l'entreprise devront envoyer des mails aux clients mais également en récupérer. Un service mail avec un serveur est donc nécessaire. 
 
-Voir la section service mail pour plus de détails.  
+Voir la section service mail pour plus de détails. (utilisateurs doivent avoir une adresse client du service mail qui est en externe).
 
 * ### Un Serveur ERP
 
