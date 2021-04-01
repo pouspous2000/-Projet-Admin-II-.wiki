@@ -26,7 +26,7 @@ Voir la section service mail pour plus de détails. (utilisateurs doivent avoir 
 
 * ### Un Serveur ERP
 
-C'est un serveur où seront stocké l'ensemble des informations qui sont mises à disposition des utilisateurs. Il permet d'administrer le réseau, gérer l'accès, les information et la base de données. 
+C'est un serveur où seront stocké l'ensemble des informations qui sont mises à disposition des utilisateurs. Il permet d'administrer le réseau, gérer l'accès, les information et la base de données. Il permet également le partage de données entre les différents comptes du réseau interne. C'est un outil essentiel au sein d'une entreprise car il permet une communication facile entre les utilisateurs et les clients.
 
 
 # Solutions envisageables
@@ -36,7 +36,48 @@ Pour avoir accès aux différents services, nous devons installer et configurer 
 ## Liste des solutions 
 
 
-pour des voir section analyse DNS (attention bien comparer l'interne et externe et voir si ce sont les mêmes besoins)
+* # DNS
+
+Pour le DNS public nous avons choisi comme solution BIND9. Il existe une configuration pour un serveur DNS interne dans BIND9. C'est pourquoi nous opterons pour la même solution que le DNS public. Pour plus d'information sur le DNS public vous pouvez vous référez <a href ="https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-du-DNS-Public">ici</a>.
+
+* # DHCP
+
+* ISC DHCPD
+
+Est un serveur DHCP qui tourne en daemon. Il permet de configurer des adresse IPv4 et IPv6.ISC DHCP est open source. 
+
+* Kea DHCP
+
+Kea est un serveur DHCP open source. Il possède des démons séparés pour les IPv4, IPv6, mais également pour le service DNS. Il permet de faire ou refaire des configurations à l'aide d'API REST. Il également possible d'intégrer au serveur un système déjà existant. Il peut gérer de grandes plages d'adressage. 
+
+
+* Choix
+
+Nous choisirons Kea DHCP qui est une nouvelle implémentation de ISC DHCP. Il couvre tous nos besoins. Comme il prend également en charge les services DNS avec BIND9 qui est notre choix des serveurs DNS, nous opterons pour cette solution.
+
+* # Mail
+
+Le serveur mail est implémenté dans le système externe, nous n'avons pas besoin d'un nouveau serveur mail en interne, il suffit de créer des clients pour le service interne. Vous trouverez plus d'informations sur le service mail <a href ="https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Analyse-service-mail">ici</a>.
+
+* # ERP
+
+* ERP5 
+
+C'est un logiciel open source écrit en Python qui permet de créer un service ERP unifié. Il permet de suivre l'évolution de l'entreprise et inclus un système de facturation et comptabilité.  
+
+* Apache OfBiz
+
+Logiciel ERP, il permet de suivre en sécurité l'évolution de l'entreprise. Souvent utilisé pour des moyennes à grandes entreprises. Un achat de fonctionnalité plus avancées est inclus. 
+
+* OpenBravo
+
+Logiciel ERP open source. Il inclus la gestion des finances, la gestion des clients, la gestion des stockes, les achats et des informations sur les ventes. Les utilisateurs ont la possibilité de configurer des paramètres notamment sur les moyens de paiements, les clients, les ventes, etc. Il permet de définir les produits d'entré et de sortit. C'est un logiciel recommander pour le secteur de fabrication ou de distribution. 
+
+* Choix
+
+OpenBravo est partiellement gratuit, malgré qu'il soit un logiciel assez complet pour l'entreprise nous ne le choisirons pas. Il en va de même pour Apache OfBiz. En effet nous visons sur la longévité de l'entreprise, c'est pourquoi nous opterons pour le logiciel simple et gratuit ERP5 qui intègre les fonctionnalités essentiels. 
+
+
 
 # Sources
 
@@ -46,7 +87,11 @@ https://www.commentcamarche.net/contents/517-le-protocole-dhcp
 https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/enregistrement-soa/
 http://www.linux-france.org/prj/edu/archinet/systeme/ch28.html
 https://erp.ooreka.fr/comprendre/marche-erp
-
+https://www.isc.org/dhcp/
+https://doc.ubuntu-fr.org/isc-dhcp-server
+https://www.lafabriquedunet.fr/blog/comparatif-logiciels-erp/#ancre3
+https://www.erp5.com
+https://ofbiz.apache.org/#
 
 # Configuration
 
