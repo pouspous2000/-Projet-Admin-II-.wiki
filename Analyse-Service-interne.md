@@ -81,17 +81,17 @@ OpenBravo est partiellement gratuit, malgré qu'il soit un logiciel assez comple
 
 # Sources
 
-https://erp.ooreka.fr/comprendre/serveur-erp
-https://www.journaldunet.fr/web-tech/dictionnaire-du-webmastering/1203373-dns-serveur-dns-domain-name-system-definition-traduction/
-https://www.commentcamarche.net/contents/517-le-protocole-dhcp
-https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/enregistrement-soa/
-http://www.linux-france.org/prj/edu/archinet/systeme/ch28.html
-https://erp.ooreka.fr/comprendre/marche-erp
-https://www.isc.org/dhcp/
-https://doc.ubuntu-fr.org/isc-dhcp-server
-https://www.lafabriquedunet.fr/blog/comparatif-logiciels-erp/#ancre3
-https://www.erp5.com
-https://ofbiz.apache.org/#
+<br>https://erp.ooreka.fr/comprendre/serveur-erp
+<br>https://www.journaldunet.fr/web-tech/dictionnaire-du-webmastering/1203373-dns-serveur-dns-domain-name-system-definition-traduction/
+<br>https://www.commentcamarche.net/contents/517-le-protocole-dhcp
+<br>https://www.ionos.fr/digitalguide/hebergement/aspects-techniques/enregistrement-soa/
+<br>http://www.linux-france.org/prj/edu/archinet/systeme/ch28.html
+<br>https://erp.ooreka.fr/comprendre/marche-erp
+<br>https://www.isc.org/dhcp/
+<br>https://doc.ubuntu-fr.org/isc-dhcp-server
+<br>https://www.lafabriquedunet.fr/blog/comparatif-logiciels-erp/#ancre3
+<br>https://www.erp5.com
+<br>https://ofbiz.apache.org/#
 
 # Configuration
 
