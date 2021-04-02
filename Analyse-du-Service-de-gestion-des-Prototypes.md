@@ -11,8 +11,8 @@ _Editeur : Cécile Bonnet_
 
 ### Répartition 
 
-Le VPS de **Cécile** contient les services du réseau interne. <br>
-Le VPS de **Noelle** contient les post utilisateurs qui seront utilisés pour tester les services.<br>
+Le VPS de **Cécile** contient les services du réseau interne ainsi que des représentations des utilisateurs pour effectuer des requêtes en interne. <br>
+Le VPS de **Noelle** ne contient pas de services. Il sera utilisé pour faire des tests.<br>
 Le VPS de **Aurélien** contient le service du réseau externe. <br>
 La répartition sur les différents VPS à été fait sur un .. de proximité pour les zones contenants les serveurs et la base de donné. Le dernier Vps a été déployé sur le 3ème vps pour pouvoir tester à la fois sur le réseau interne et le réseau externe ainsi que pour uniformiser la répartition.  
 
@@ -25,8 +25,18 @@ Pour fonctionner, fail2ban va utiliser le firewall iptables (= iptables est un l
 Chaque service sera créé en virtualisation dans un container docker à l'aide d'une image implémenté par nous même. ( 1 container/service).
 
 ## Les services peuvent ils être sortis des containers docker pour être directement implémenté dans un réseau d'entreprise ? 
-Oui, car le container Docker peut être configuré de la même manière que l'environnement à partir duquel le service va être déployé. De plus, la containerisation par opposition à la virtualisation fournit les outils nécessaire pour découper les applications en blocs appelés images ce qui va facilité le déploiement en permettant de configurer des bouts de l'applications sans pour autant devoir désactiver le reste. 
+Oui dans l'ensemble, car le container Docker peut être configuré de la même manière que l'environnement à partir duquel le service va être déployé. De plus, la containerisation par opposition à la virtualisation fournit les outils nécessaire pour découper les applications en blocs appelés images ce qui va facilité le déploiement en permettant de configurer des bouts de l'applications sans pour autant devoir désactiver le reste. 
+Dans un premier temps, nous avions mis les utilisateurs dans un Vps différent des services interne et externe mais cela nécessitait des requêtes supplémentaires pour qu'elles soit considéré comme des requêtes internes. Par conséquent pour se rapprocher au maximum des configuration d'un réseau d'entreprise, nous les avons déplacé dans le même vps que les services interne.  
+<br> 
+Pour le DNS public: Les fichiers de zones seront différents ainsi que   
 
+Pour le VoIp : Il y aura forcément plus de posts implémenté que pour les tests.   
+
+Pour le service mail :   
+
+Pour les services interne :   
+
+ 
 # Sources 
 
 https://www.redhat.com/fr/topics/containers/what-is-docker<br>
