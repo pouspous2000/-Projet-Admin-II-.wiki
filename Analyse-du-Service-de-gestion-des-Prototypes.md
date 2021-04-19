@@ -28,11 +28,11 @@ Chaque service sera créé en virtualisation dans un container docker à l'aide 
 Oui dans l'ensemble, car le container Docker peut être configuré de la même manière que l'environnement à partir duquel le service va être déployé. De plus, la containerisation par opposition à la virtualisation fournit les outils nécessaire pour découper les applications en blocs appelés images ce qui va facilité le déploiement en permettant de configurer des bouts de l'applications sans pour autant devoir désactiver le reste. 
 Dans un premier temps, nous avions mis les utilisateurs dans un Vps différent des services interne et externe mais cela nécessitait des requêtes supplémentaires pour qu'elles soit considéré comme des requêtes internes. Par conséquent pour se rapprocher au maximum des configuration d'un réseau d'entreprise, nous les avons déplacé dans le même vps que les services interne.  
 <br> 
-Pour le DNS public: Les fichiers de zones seront différents ainsi que   
+Pour le DNS public: Les configs seront identiques sauf les adresses ip (AA records et les réseaux internes)
 
 Pour le VoIp : Il y aura forcément plus de posts implémenté que pour les tests.   
 
-Pour le service mail :   
+Pour le service mail : Les configurations ne changent pas sauf pour les adresses IP. 
 
 Pour les services interne :   
 
