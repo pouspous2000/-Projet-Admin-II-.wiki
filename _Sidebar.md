@@ -40,4 +40,4 @@
 
 
 # **Plans de travail** <br>
-* <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Plan-de-travail"> Plan de travail Aurélien Brille>
+* <a href = "https://github.com/pouspous2000/-Projet-Admin-II-/wiki/Plan-de-travail"> Plans de travail du groupe
