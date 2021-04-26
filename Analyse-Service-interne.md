@@ -63,6 +63,9 @@ Le serveur mail est implémenté dans le système externe, nous n'avons pas beso
 
 * ERP5 
 
+dire que le rep a besoin de service web pour le confirmer il faut php soit fonctionnel et mysql
+le choix d'ers est déjà fournit par l'entreprise. 
+
 C'est un logiciel open source écrit en Python qui permet de créer un service ERP unifié. Il permet de suivre l'évolution de l'entreprise et inclus un système de facturation et comptabilité.  
 
 * Apache OfBiz
