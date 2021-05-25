@@ -24,23 +24,25 @@ Dans ce fichier nous pouvons retrouver les lignes suivantes;
 ```
 
 
-On déclare l'hôte virtuel dans 
+On déclare l'hôte virtuel. Il doit répondre aux requêtes de toutes les adresses IP sur le port 4000 ici.
+
 
 ```shell
 <VirtualHost *:4000>
 ```
-Il doit répondre aux requêtes de toutes les adresses IP sur le port 4000 ici.
+
+L'hote virtuel sera seulement appelé par ce nom de domaine et son alias.
 
 ```shell
 ServerName l2-9.ephec-ti.be
 ServerAlias www.l2-9.ephec-ti.be
 ```
-l'hote virtuel sera seulement appelé par ce nom de domaine et son alias.
+
+Précise le chemin des répertories utilisés pour l'hôte virtuel.
 
 ```shell
 DocumentRoot /var/www/html
 ```
-Précise le chemin des répertories utilisés pour l'hôte virtuel.
 
 
 
