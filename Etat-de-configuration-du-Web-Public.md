@@ -1,16 +1,17 @@
 <a href="https://github.com/pouspous2000/-Projet-Admin-II-/tree/main/server-web/site-vitrine">fichiers configuration ici</a>
 
-#Dockerfile
+# Dockerfile
 
 Dans le répertoire courant du server web soit dans server-web/site-vitrine lancez les commandes suivantes. Le docker build construira une image à partir du Dockerfile qui se trouve dans le même répertoire. 
 
 ```shell
 # docker build -t woodyserver .
-# docker run --name woody -p 4000:80 -t -I woodyserver /bin/bash
+# docker run --name woody -p 4000:80 -t -i woodyserver
 ```
 
 Pour l'instant le container se lance sur le port 4000. Lors de la sécurité on lancera sur https et donc on changera le port en 443.
 
+Le site s'affiche pour l'instant sur http://localhost:4000
 
 # Dossiers de configuration Apache2
 
