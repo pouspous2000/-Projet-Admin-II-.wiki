@@ -63,6 +63,16 @@ Précise le chemin des répertories utilisés pour l'hôte virtuel.
 DocumentRoot /var/www/html
 ```
 
+## sites-enabled
+
+C'est le dossier qui contient les fichiers de configuration des sites accessible.
+Pour rendre un site accessible il faut le préciser à partir de son fichier de configuration. Il suffit de lancer la commande;
+
+```shell
+a2ensite 000-default.conf
+```
+
+
 ## var/www/html
 
 C'est dans ce dossier que se trouve le fichier HTML qui sera appelé. En effet Apache cherche par défaut un fichier index.html dans var/www/html grâce au chemin passé en configuration. 
