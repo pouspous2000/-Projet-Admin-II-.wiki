@@ -7,7 +7,7 @@ sites-available est un dossier qui contient des fichiers de configuration des di
 ### 000-default.conf
 
 Dans ce fichier nous pouvons retrouver les lignes suivantes;
-
+```shell
 <VirtualHost *:4000>
    ServerName localhost
    ServerAlias www.l2-9.ephec-ti.be
@@ -21,6 +21,7 @@ Dans ce fichier nous pouvons retrouver les lignes suivantes;
    </Directory>
 
 </VirtualHost>
+```
 
 
 
