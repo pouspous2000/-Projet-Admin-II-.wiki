@@ -44,5 +44,8 @@ Précise le chemin des répertories utilisés pour l'hôte virtuel.
 DocumentRoot /var/www/html
 ```
 
+## var/www/html
+
+C'est dans ce dossier que se trouve le fichier HTML qui sera appelé. En effet Apache cherche par défaut un fichier index.html dans var/www/html grâce au chemin passé en configuration. 
 
 
