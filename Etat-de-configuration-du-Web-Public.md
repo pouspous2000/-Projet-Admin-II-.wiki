@@ -1,5 +1,7 @@
 <a href="https://github.com/pouspous2000/-Projet-Admin-II-/tree/main/server-web/site-vitrine">fichiers configuration ici</a>
 
+<details>
+<summary>Site vitrine</summary>
 # Dockerfile
 
 Dans le répertoire courant du server web soit dans server-web/site-vitrine lancez les commandes suivantes. Le docker build construira une image à partir du Dockerfile qui se trouve dans le même répertoire. 
@@ -63,4 +65,8 @@ DocumentRoot /var/www/html
 
 C'est dans ce dossier que se trouve le fichier HTML qui sera appelé. En effet Apache cherche par défaut un fichier index.html dans var/www/html grâce au chemin passé en configuration. 
 
+</details>
 
+<details>
+<summary>Site b2b</summary>
+</details>
