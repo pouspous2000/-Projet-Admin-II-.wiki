@@ -9,7 +9,7 @@ sites-available est un dossier qui contient des fichiers de configuration des di
 Dans ce fichier nous pouvons retrouver les lignes suivantes;
 ```shell
 <VirtualHost *:4000>
-   ServerName localhost
+   ServerName l2-9.ephec-ti.be
    ServerAlias www.l2-9.ephec-ti.be
    ServerAdmin kh.noelle@gmail.com
    DocumentRoot /var/www/html
@@ -22,6 +22,25 @@ Dans ce fichier nous pouvons retrouver les lignes suivantes;
 
 </VirtualHost>
 ```
+
+
+On déclare l'hôte virtuel dans 
+
+```shell
+<VirtualHost *:4000>
+```
+Il doit répondre aux requêtes de toutes les adresses IP sur le port 4000 ici.
+
+```shell
+ServerName l2-9.ephec-ti.be
+ServerAlias www.l2-9.ephec-ti.be
+```
+l'hote virtuel sera seulement appelé par ce nom de domaine et son alias.
+
+```shell
+DocumentRoot /var/www/html
+```
+Précise le chemin des répertories utilisés pour l'hôte virtuel.
 
 
 
