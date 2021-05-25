@@ -3,7 +3,8 @@
 <details>
 <summary>Site vitrine</summary>
 </br>
-# Dockerfile
+
+ # Dockerfile
 
 Dans le répertoire courant du server web soit dans server-web/site-vitrine lancez les commandes suivantes. Le docker build construira une image à partir du Dockerfile qui se trouve dans le même répertoire. 
 
