@@ -15,6 +15,17 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
 # Responsables 
 
 <table>
+  <tr>
+    <td>Jean</td>
+    <td>Biche</td>
+  </tr>
+  <tr>
+    <td>Jeanne</td>
+    <td>Biche</td>
+  </tr>
+</table>
+
+<table>
     <tr>
         <th>Service</th>
         <th>Cécile Bonnet</th>
