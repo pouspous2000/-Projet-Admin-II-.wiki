@@ -12,8 +12,6 @@ Nous avons créer des fichiers pour les différentes tâches de chaque service, 
 
 Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque membre du groupe avait au moins une analyse, une configuration, une documentation et une sécurité à faire. 
 
----
-
 # Responsables 
 
 <table>
