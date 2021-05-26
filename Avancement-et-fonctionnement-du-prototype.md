@@ -24,9 +24,9 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
     </tr>
     <tr>
         <td>Analyse</td>
-        <td>DNS, proto</td>
-        <td></td>
-        <td></td>
+        <td>DNS, gestion du prototype</td>
+        <td>Web, VoIP</td>
+        <td>Mail, Service interne</td>
     </tr>
 
     <tr>
