@@ -1,8 +1,7 @@
-# Etat d'avancement 1
+# 
 <details>
 <summary>Etat d'avancement 1</summary>
-</detail>
- </br>
+</details>
 
 # Etat d'avancement 2
 <details>
