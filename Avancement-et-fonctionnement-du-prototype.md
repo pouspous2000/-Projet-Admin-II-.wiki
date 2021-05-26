@@ -14,23 +14,13 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
 
 # Responsables 
 
-<table>
-  <tr>
-    <td>Jean</td>
-    <td>Biche</td>
-  </tr>
-  <tr>
-    <td>Jeanne</td>
-    <td>Biche</td>
-  </tr>
-</table>
 
 <table>
     <tr>
-        <th>Service</th>
-        <th>Cécile Bonnet</th>
-        <th>Aurélien Brille</th>
-        <th>Noelle Khazoum</th>
+        <td>Service</td>
+        <td>Cécile Bonnet</td>
+        <td>Aurélien Brille</td>
+        <td>Noelle Khazoum</td>
     </tr>
 
     <tr>
