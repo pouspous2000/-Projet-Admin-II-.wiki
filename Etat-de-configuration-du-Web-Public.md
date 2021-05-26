@@ -81,4 +81,35 @@ C'est dans ce dossier que se trouve le fichier HTML qui sera appelé. En effet A
 
 <details>
 <summary>Site b2b</summary>
-</details>
+
+# php
+Le dossier php contient les pages php, le fichier de configuration pour apache et le Dockerfile qui créera l'image 
+
+## Dockerfile
+
+Le dockerfile sert a créer une image pour php avec l'extension mysql. Il ne faut pas le lancer, le lancement se fera via le docker-compose.
+
+## b2b.conf
+
+Pour l'instant le serveur est lancé en localhost car il faut encore configurer les adresses IP.
+
+```shell
+ServerName localhost
+ServerAlias b2b.l2-9.ephec-ti.be
+```
+
+# Docker-compose
+
+Afin de lancer php, mysql et apache2 en même nous avons besoin d'utiliser docker-compose.
+
+## docker-compose.yml
+
+Le fichier permet de définir les services utilisés ainsi que les volumes, les dépendances et les fichiers. 
+Le fichier de configuration d'apache2, 000-default.conf reste inchangé pour le moment
+Afin de le lancer il suffit de taper la commande suivante. 
+
+```shell
+# docker-compose up
+```
+Pour l'instant le site est accessible via http://localhost:8000
+
