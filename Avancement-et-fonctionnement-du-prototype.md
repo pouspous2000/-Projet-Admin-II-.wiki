@@ -22,6 +22,12 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
         <td>Aurélien Brille</td>
         <td>Noelle Khazoum</td>
     </tr>
+    <tr>
+        <td>Analyse</td>
+        <td>DNS, proto</td>
+        <td></td>
+        <td></td>
+    </tr>
 
     <tr>
         <td>Analyse</td>
