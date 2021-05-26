@@ -16,22 +16,21 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
 
 <table>
     <tr>
-        <th></th>
+        <th>Service</th>
         <th>Cécile Bonnet</th>
         <th>Aurélien Brille</th>
         <th>Noelle Khazoum</th>
-
     </tr>
 
     <tr>
         <td>Analyse</td>
         <td>DNS, gestion du prototype</td>
         <td>Web, VoIP</td>
-        <td>Mail, Service interne</td>
-    
+        <td>Mail, Service interne</td>    
     </tr>
-
 </table>
+
+</br>
 
 </details>
 
