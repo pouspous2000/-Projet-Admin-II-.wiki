@@ -18,7 +18,7 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
 
 <table>
     <tr>
-        <th>" "</th>
+        <th></th>
         <th>Cécile Bonnet</th>
         <th>Aurélien Brille</th>
         <th>Noelle Khazoum</th>
