@@ -30,27 +30,7 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
         <td>Mail, Service interne</td>
     
     </tr>
-    <tr>
-        <td>Configuration</td>
-        <td>Mail, VoIP</td>
-        <td>DNS, service interne</td>
-        <td>Web, gestion du prototype</td>
-    
-    </tr>
-    <tr>
-        <td>Documentation</td>
-        <td>Web, VoIPP</td>
-        <td>Mail, Gestion du prototype</td>
-        <td>DNS, service interne</td>
-    
-    </tr>
-    <tr>
-        <td>Sécurité</td>
-        <td>DNS, service interne</td>
-        <td>Web, VoIP</td>
-        <td>Mail, gestation du prototype</td>
-    
-    </tr>
+
 </table>
 
 </details>
