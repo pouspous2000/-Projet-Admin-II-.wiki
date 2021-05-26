@@ -96,4 +96,20 @@ Une fois le docker-compose.yml lancé, le site est accessible via http://localho
 >Etat d'avancement pour la date finale
 <details>
  <summary>Details</summary>
+
+# 1. Web
+***
+
+# 2. DNS
+***
+
+# 3. Mail
+***
+
+# 4. VoIP
+***
+
+# 5. Services internes
+***
+</details>
 </detail>
