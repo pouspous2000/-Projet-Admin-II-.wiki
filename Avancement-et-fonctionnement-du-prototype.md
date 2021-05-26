@@ -28,6 +28,30 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
         <td>Web, VoIP</td>
         <td>Mail, Service interne</td>
     </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
 
     <tr>
         <td>Analyse</td>
