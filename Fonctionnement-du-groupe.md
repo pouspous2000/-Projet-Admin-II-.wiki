@@ -46,3 +46,13 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
 </table>
 
 ***
+
+# Méthode de travail
+
+## Docker
+
+Chaque membre du groupe travail sur ses configuration à partir d'un dockerfile. Les images créer pour différents services se trouvent sur <a href="https://hub.docker.com/repository/docker/nokh9/woodyserver">DockerHub</a>. Une fois toutes les images créer, elles seront récupérées sur les VPS.
+
+## VPS
+
+Les services n'ont pas encore été déployés sur les VPS. 
