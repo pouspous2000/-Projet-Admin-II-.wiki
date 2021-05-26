@@ -65,13 +65,13 @@ Les sites ne sont pas encore accessible via les noms de domaines adéquats. Nous
 ## l2-9.ephec-ti.be
 
 Une fois le Dockerfile lancé, le site est accessible via http://localhost:4000. Une page HTML s'affiche correctement.
-
+***
 ## b2b.l2-9.ephec-ti.be
 
 Une fois le docker-compose.yml lancé, le site est accessible via http://localhost:8000. Une page écrite en php s'affiche avec le contenu sélectionné de la base de données.
 
 > ## A faire
-Pouvoir accéder aux sites via les domaines respectives.
+> Pouvoir accéder aux sites via les domaines respectives.
 
 
 </details>
