@@ -20,6 +20,7 @@ Nous avons ensuite répartie de façon équitable ces tâches. Ainsi chaque memb
         <th>Cécile Bonnet</th>
         <th>Aurélien Brille</th>
         <th>Noelle Khazoum</th>
+
     </tr>
 
     <tr>
