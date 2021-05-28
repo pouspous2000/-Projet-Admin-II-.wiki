@@ -12,10 +12,10 @@ _Editeur : Cécile Bonnet_
 
 ### Répartition 
 
-Le VPS de **Cécile** contient les services du réseau interne ainsi que des représentations des utilisateurs pour effectuer des requêtes en interne. <br>
+Le VPS de **Aurélien** contient les services du réseau interne de la SECURE ZONE ainsi que la représentation des utilisateurs du LAN. <br>
 Le VPS de **Noelle** ne contient pas de services. Il sera utilisé pour faire des tests.<br>
-Le VPS de **Aurélien** contient le service du réseau externe. <br>
-La répartition sur les différents VPS à été fait sur un .. de proximité pour les zones contenants les serveurs et la base de donné. Le dernier Vps a été déployé sur le 3ème vps pour pouvoir tester à la fois sur le réseau interne et le réseau externe ainsi que pour uniformiser la répartition.  
+Le VPS de **Cécile** contient les service du réseau externe, la DMZ. <br>
+Les services ont été répartient sur les vps selon leur zone d'appartenance. Le fait de ne pas séparer le LAN Utilisateur de la Secur Zone permet d'effectuer des tests en interne (ex : Mail, VOIP..) en interne sans devoir passer par des étapes supplémentaires qui s'éloigneraient de l'implémentation réelle dans un réseau d'entreprise. 
 
 ### Sécurisation 
 
