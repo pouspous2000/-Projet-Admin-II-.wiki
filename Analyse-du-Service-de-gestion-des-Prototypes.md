@@ -6,7 +6,7 @@ _Editeur : Cécile Bonnet_
 ## Représentation de la distribution des services sur les vps 
 
 ![Prototype VPS1](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/Sch%C3%A9ma_Prototype_VPS_Aur%C3%A9.png)
-![Prototype VPS2]()
+![Prototype VPS2](https://github.com/pouspous2000/-Projet-Admin-II-/blob/main/Document_Wiki/VPS_C%C3%A9cile.png)
 
 ## Explication du Prototype 
 
