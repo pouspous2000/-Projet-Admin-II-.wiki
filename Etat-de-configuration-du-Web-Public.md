@@ -111,5 +111,17 @@ Afin de le lancer il suffit de taper la commande suivante.
 ```shell
 # docker-compose up
 ```
+
+S'il y a des modifications apportées à la base de données il faudra apporter le nouveau volume mysql au docker-compose. Pour cela il faut entrer les commandes suivantes:
+
+```shell
+# docker-compose down
+```
+et ensuite refaire
+
+```shell
+# docker-compose up
+```
+
 Pour l'instant le site est accessible via http://localhost:8000
 
