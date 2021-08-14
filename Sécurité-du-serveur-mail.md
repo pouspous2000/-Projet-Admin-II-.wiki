@@ -39,11 +39,12 @@ C'est une méthode qui vérifie que les courriers envoyés n'ont pas été modif
 
 Protocole qui utilise les mécanismes de SPF et DKIM pour l'authentification des données. Il empêche ainsi les hackers de se faire passer pour une tiers personne
 
+# Configuration
 
 
 # Sources
 
-https://www.apriorit.com/qa-blog/428-mail-server-security-testing
-https://www.axigen.com/articles/how-to-secure-mail-server_98.html
-https://vuldb.com/?type.mail_server_software
+* https://www.apriorit.com/qa-blog/428-mail-server-security-testing
+* https://www.axigen.com/articles/how-to-secure-mail-server_98.html
+* https://vuldb.com/?type.mail_server_software
 
